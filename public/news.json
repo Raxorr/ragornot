@@ -1,5 +1,13 @@
 [
   {
+    "id": "hacker-news-i-built-veltra-a-custom-c-20-cpu-inference-engine-for-local-",
+    "headline": "I built Veltra: a custom C++20 CPU inference engine for local LLMs",
+    "source": "Hacker News",
+    "url": "https://github.com/MrRetslav/veltra-public",
+    "publishedAt": "2026-11-29T16:34:40.000Z",
+    "topic": "LLM"
+  },
+  {
     "id": "simon-willison-s-blog-code-driven-ai-illustrations-are-more-useful-than-images-fro",
     "headline": "Code-driven AI illustrations are more useful than images from dedicated image models",
     "source": "Simon Willison's Blog",
@@ -383,14 +391,6 @@
     "topic": "LLM",
     "summary": "A 48-minute video walkthrough of token sampling, watermark detection, and removal",
     "imageUrl": "https://substack-post-media.s3.amazonaws.com/public/images/fb73bfb5-0291-4e5e-b425-6c3be054276e_1914x1076.png"
-  },
-  {
-    "id": "hacker-news-show-hn-pigame-pi-llm-plays-black-box-browser-games-via-obse",
-    "headline": "Show HN: Pigame – pi+LLM plays black-box browser games via observe/move tools",
-    "source": "Hacker News",
-    "url": "https://github.com/ifoxhz/pigame",
-    "publishedAt": "2026-08-21T01:20:26.000Z",
-    "topic": "LLM"
   },
   {
     "id": "hugging-face-blog-multi-vector-late-interaction-embedding-models-with-sentence",
