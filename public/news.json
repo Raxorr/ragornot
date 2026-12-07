@@ -1,5 +1,14 @@
 [
   {
+    "id": "simon-willison-s-blog-llm-ui-smells-how-to-avoid-them",
+    "headline": "LLM UI Smells & How to Avoid Them",
+    "source": "Simon Willison's Blog",
+    "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+    "publishedAt": "2026-12-07T05:33:18.000Z",
+    "topic": "LLM",
+    "summary": "LLM UI Smells &amp; How to Avoid Them Everyone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", etc . The more you lean into tools like Claude to help with UI desi"
+  },
+  {
     "id": "simon-willison-s-blog-datasette-llm-0-2a0",
     "headline": "datasette-llm 0.2a0",
     "source": "Simon Willison's Blog",
