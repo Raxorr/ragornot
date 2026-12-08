@@ -1,5 +1,14 @@
 [
   {
+    "id": "simon-willison-s-blog-the-llm-cli-tool-with-reasoning-openai-endpoints-and-integra",
+    "headline": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+    "source": "Simon Willison's Blog",
+    "url": "https://simonwillison.net/2026/Dec/7/llm/",
+    "publishedAt": "2026-12-07T23:57:32.000Z",
+    "topic": "LLM",
+    "summary": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7) I've expanded the scope of my advent calendar series to include other projects in the wider Datasette ecosystem, "
+  },
+  {
     "id": "aws-machine-learning-blog-best-practices-for-reducing-image-summarization-costs-with-p",
     "headline": "Best practices for reducing image summarization costs with prompt engineering strategies",
     "source": "AWS Machine Learning Blog",
@@ -27,6 +36,25 @@
     "summary": "Carbon Arc, a data-infrastructure startup, used Amazon Bedrock AgentCore to turn pipeline onboarding from a median of 59 days of hand-written code into a single automated run of about two and a half hours. Engineers now "
   },
   {
+    "id": "import-ai-import-ai-484-semi-autonomous-ai-research-google-s-cell-llm-",
+    "headline": "Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI",
+    "source": "Import AI",
+    "url": "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai",
+    "publishedAt": "2026-12-07T14:02:45.000Z",
+    "topic": "LLM",
+    "summary": "Who decides about the moon?",
+    "imageUrl": "https://substackcdn.com/image/fetch/$s_!3yYS!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd6d17996-2bef-40a4-abe3-be72a0e8a227_258x258.png"
+  },
+  {
+    "id": "simon-willison-s-blog-datasette-llm-0-3a0",
+    "headline": "datasette-llm 0.3a0",
+    "source": "Simon Willison's Blog",
+    "url": "https://simonwillison.net/2026/Dec/7/datasette-llm-2/",
+    "publishedAt": "2026-12-07T07:03:41.000Z",
+    "topic": "LLM",
+    "summary": "Release: datasette-llm 0.3a0 Users with the new manage-llm-models permission can choose the default model for each purpose, and which models are allowed or blocked, at /-/llm . Settings in datasette.yaml take priority. C"
+  },
+  {
     "id": "simon-willison-s-blog-llm-ui-smells-how-to-avoid-them",
     "headline": "LLM UI Smells & How to Avoid Them",
     "source": "Simon Willison's Blog",
@@ -34,150 +62,6 @@
     "publishedAt": "2026-12-07T05:33:18.000Z",
     "topic": "LLM",
     "summary": "LLM UI Smells &amp; How to Avoid Them Everyone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", etc . The more you lean into tools like Claude to help with UI desi"
-  },
-  {
-    "id": "arxiv-cs-cl-when-continuous-latent-reasoning-fails-a-controlled-study-of",
-    "headline": "When Continuous Latent Reasoning Fails: A Controlled Study of Representation Collapse",
-    "source": "arXiv (cs.CL)",
-    "url": "https://arxiv.org/abs/2612.06444",
-    "publishedAt": "2026-12-07T05:00:00.000Z",
-    "topic": "Cost",
-    "summary": "Large language models can solve multi-step problems with explicit chain-of-thought reasoning, but generating these extra tokens makes inference slow and expensive, especially when an LLM processes many records in a big d"
-  },
-  {
-    "id": "arxiv-cs-cl-evidential-graph-reasoning-for-llm-factuality-a-belief-funct",
-    "headline": "Evidential Graph Reasoning for LLM Factuality: A Belief-Function Fusion of Retrieved Triples",
-    "source": "arXiv (cs.CL)",
-    "url": "https://arxiv.org/abs/2612.06456",
-    "publishedAt": "2026-12-07T05:00:00.000Z",
-    "topic": "RAG",
-    "summary": "In claim verification, retrieval-augmented generation (RAG) reduces hallucination by supplying external context, but the retrieved evidence is combined inside the model's generation, so each fact's influence on the verdi"
-  },
-  {
-    "id": "arxiv-cs-cl-same-diagnosis-different-evidence-maps-a-rashomon-effect-in-",
-    "headline": "Same Diagnosis, Different Evidence Maps: A \"Rashomon Effect\" in Clinical Evidence Appraisal",
-    "source": "arXiv (cs.CL)",
-    "url": "https://arxiv.org/abs/2612.06563",
-    "publishedAt": "2026-12-07T05:00:00.000Z",
-    "topic": "LLM",
-    "summary": "Agreement on a correct diagnosis can conceal disagreement about the evidence supporting it. We examine this gap across eight large language models on diagnosis questions from MedQA and MedMCQA. Using Script Concordance T"
-  },
-  {
-    "id": "arxiv-cs-cl-evaluating-the-efficacy-of-emotion-steering-in-large-languag",
-    "headline": "Evaluating the Efficacy of Emotion Steering in Large Language Model-Based Virtual Patients",
-    "source": "arXiv (cs.CL)",
-    "url": "https://arxiv.org/abs/2612.06575",
-    "publishedAt": "2026-12-07T05:00:00.000Z",
-    "topic": "LLM",
-    "summary": "Clinical communication training requires learners to recognize and respond to patients' emotional cues. Large language model (LLM)-based virtual patients offer scalable opportunities to practice with different emotional "
-  },
-  {
-    "id": "arxiv-cs-cl-embedding-initialization-from-pre-trained-language-models-pr",
-    "headline": "Embedding Initialization from Pre-trained Language Models: Procrustes-Aligned Embeddings for Improved Training",
-    "source": "arXiv (cs.CL)",
-    "url": "https://arxiv.org/abs/2612.06578",
-    "publishedAt": "2026-12-07T05:00:00.000Z",
-    "topic": "LLM",
-    "summary": "Large Language Models (LLMs) have grown in popularity since 2022. During this time, many different model architectures have been explored and many more models have been trained. Training these models comes with significa"
-  },
-  {
-    "id": "arxiv-cs-cl-the-selection-rule-can-reverse-llm-abliteration-tool-compari",
-    "headline": "The Selection Rule Can Reverse LLM Abliteration Tool Comparisons: A Case Study of Heretic 1.x and 2.0 on Qwen2.5",
-    "source": "arXiv (cs.CL)",
-    "url": "https://arxiv.org/abs/2612.06691",
-    "publishedAt": "2026-12-07T05:00:00.000Z",
-    "topic": "LLM",
-    "summary": "Abliteration tools remove refusal from open-weight large language models (LLMs) by weight editing, and the released model is chosen from a search by a selection rule that caps its divergence from the original. Tools are "
-  },
-  {
-    "id": "arxiv-cs-cl-reranking-misses-the-bridge-diagnosing-multi-hop-rag-failure",
-    "headline": "Reranking Misses the Bridge: Diagnosing Multi-Hop RAG Failures with Grounded-Bridge Reranking",
-    "source": "arXiv (cs.CL)",
-    "url": "https://arxiv.org/abs/2612.06892",
-    "publishedAt": "2026-12-07T05:00:00.000Z",
-    "topic": "RAG",
-    "summary": "Retrieval-augmented generation (RAG) has become the standard recipe for knowledge-intensive question answering, and its hardest setting is multi-hop QA, where evidence must be chained across passages. However, the rerank"
-  },
-  {
-    "id": "arxiv-cs-cl-rsr-edit-suppressing-contextual-knowledge-rollback-via-stage",
-    "headline": "RSR-Edit: Suppressing Contextual Knowledge Rollback via Stage-Specific Refinement",
-    "source": "arXiv (cs.CL)",
-    "url": "https://arxiv.org/abs/2612.06917",
-    "publishedAt": "2026-12-07T05:00:00.000Z",
-    "topic": "LLM",
-    "summary": "Knowledge editing updates specific factual associations in large language models without full retraining. In deployment, prompts may include contexts that mention outdated facts. Under such conditions, an edited model ma"
-  },
-  {
-    "id": "arxiv-cs-ir-ranking-beyond-retrieval-bounded-personalization-llm-reranki",
-    "headline": "Ranking Beyond Retrieval: Bounded Personalization, LLM Reranking and Exact-Name Resolution for Enterprise MCP Tool Discovery",
-    "source": "arXiv (cs.IR)",
-    "url": "https://arxiv.org/abs/2612.06553",
-    "publishedAt": "2026-12-07T05:00:00.000Z",
-    "topic": "RAG",
-    "summary": "Enterprise gateways for the Model Context Protocol (MCP) expose thousands of tools behind one endpoint, so LLM agents must find tools by search. Our earlier work, SCOUT, showed that hybrid sparse and dense retrieval cuts"
-  },
-  {
-    "id": "arxiv-cs-ir-chunkingvdr-bridging-page-level-and-token-level-visual-docum",
-    "headline": "ChunkingVDR: Bridging Page-Level and Token-Level Visual Document Retrieval with Structured Page Chunks",
-    "source": "arXiv (cs.IR)",
-    "url": "https://arxiv.org/abs/2612.07150",
-    "publishedAt": "2026-12-07T05:00:00.000Z",
-    "topic": "RAG",
-    "summary": "Visual Document Retrieval (VDR) builds retrieval systems by encoding page image into embedding with vision-language models. Existing methods face a fundamental trade-off. Token-level multi-vector models enable fine-grain"
-  },
-  {
-    "id": "arxiv-cs-ir-llm-enhanced-multi-hypergraph-diffusion-network-for-api-reco",
-    "headline": "LLM-Enhanced Multi-Hypergraph Diffusion Network for API Recommendation",
-    "source": "arXiv (cs.IR)",
-    "url": "https://arxiv.org/abs/2612.07840",
-    "publishedAt": "2026-12-07T05:00:00.000Z",
-    "topic": "LLM",
-    "summary": "Web API recommendation aims to identify APIs that satisfy mashup requirements, thereby improving service discovery and composition efficiency. However, achieving accurate API recommendation still faces three main limitat"
-  },
-  {
-    "id": "arxiv-cs-ir-edgevdb-a-324-kb-vector-database-for-sub-millisecond-on-devi",
-    "headline": "EdgeVDB: A 324 KB Vector Database for Sub-Millisecond On-Device RAG",
-    "source": "arXiv (cs.IR)",
-    "url": "https://arxiv.org/abs/2612.07423",
-    "publishedAt": "2026-12-07T05:00:00.000Z",
-    "topic": "RAG",
-    "summary": "Retrieval-augmented generation is moving onto phones and other edge devices, where the retrieval layer must fit in a small binary, run without a server, and perform well on mobile processors. We present EdgeVDB, an open-"
-  },
-  {
-    "id": "arxiv-cs-ir-vision-language-identity-reranking-for-text-to-image-person-",
-    "headline": "Vision-Language Identity Reranking for Text-to-Image Person Retrieval",
-    "source": "arXiv (cs.IR)",
-    "url": "https://arxiv.org/abs/2612.07762",
-    "publishedAt": "2026-12-07T05:00:00.000Z",
-    "topic": "RAG",
-    "summary": "Text-to-image person retrieval (TIPR) searches a gallery for every image of a person described in natural language. A description is written from a single image, so other views of the person may hide some described attri"
-  },
-  {
-    "id": "arxiv-cs-ir-spike-hijacking-in-late-interaction-retrieval",
-    "headline": "Spike Hijacking in Late-Interaction Retrieval",
-    "source": "arXiv (cs.IR)",
-    "url": "https://arxiv.org/abs/2604.05253",
-    "publishedAt": "2026-12-07T05:00:00.000Z",
-    "topic": "RAG",
-    "summary": "Late-interaction retrievers score a document with hard maximum similarity (MaxSim): each query token keeps only its best-matching document patch. We study how this rule shapes training and what it exposes to attack. In a"
-  },
-  {
-    "id": "arxiv-cs-ir-local-to-global-sentence-level-graph-reranking-for-scientifi",
-    "headline": "Local-to-Global Sentence-Level Graph Reranking for Scientific Synthesis",
-    "source": "arXiv (cs.IR)",
-    "url": "https://arxiv.org/abs/2608.30525",
-    "publishedAt": "2026-12-07T05:00:00.000Z",
-    "topic": "RAG",
-    "summary": "Retrieval-augmented scientific synthesis aims to answer complex research questions by integrating information from multiple papers into comprehensive and well-grounded responses. Since the generator can only synthesize t"
-  },
-  {
-    "id": "arxiv-cs-ir-granite-embedding-vision-r2",
-    "headline": "Granite Embedding Vision R2",
-    "source": "arXiv (cs.IR)",
-    "url": "https://arxiv.org/abs/2611.35217",
-    "publishedAt": "2026-12-07T05:00:00.000Z",
-    "topic": "RAG",
-    "summary": "We introduce granite-embedding-748m-vision-r2, a 748M-parameter multilingual embedding model that makes visual document retrieval practical at enterprise scale. It retrieves page images directly from text queries without"
   },
   {
     "id": "simon-willison-s-blog-datasette-llm-0-2a0",
@@ -224,6 +108,26 @@
     "topic": "Cost"
   },
   {
+    "id": "last-week-in-ai-last-week-in-ai-349-jensen-s-back-ai-solves-maths-market-swi",
+    "headline": "Last Week in AI #349 - Jensen’s Back, AI solves Maths, Market Swings",
+    "source": "Last Week in AI",
+    "url": "https://lastweekin.ai/p/last-week-in-ai-349-jensens-back",
+    "publishedAt": "2026-12-01T09:59:52.000Z",
+    "topic": "LLM",
+    "summary": "Nvidia reinstates Jensen Huang as CEO after Trump intervenes in ouster, Claude-assisted Riemann hypothesis proof sparks verification scramble and crypto fears, Anthropic’s record IPO swings as Nvidia",
+    "imageUrl": "https://substackcdn.com/image/fetch/$s_!3tuf!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8915962b-61c0-4b1b-b5e2-cdef82758931_1720x980.png"
+  },
+  {
+    "id": "import-ai-import-ai-483-google-s-self-healing-datacenter-autonomous-el",
+    "headline": "Import AI 483: Google's self-healing datacenter; autonomous electrical engineering; AI and the scientific method",
+    "source": "Import AI",
+    "url": "https://importai.substack.com/p/import-ai-483-googles-self-healing",
+    "publishedAt": "2026-11-30T13:31:36.000Z",
+    "topic": "AI",
+    "summary": "What else reaches back in time besides AI?",
+    "imageUrl": "https://substackcdn.com/image/fetch/$s_!3yYS!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd6d17996-2bef-40a4-abe3-be72a0e8a227_258x258.png"
+  },
+  {
     "id": "simon-willison-s-blog-code-driven-ai-illustrations-are-more-useful-than-images-fro",
     "headline": "Code-driven AI illustrations are more useful than images from dedicated image models",
     "source": "Simon Willison's Blog",
@@ -231,6 +135,26 @@
     "publishedAt": "2026-11-28T17:45:40.000Z",
     "topic": "LLM",
     "summary": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to crea"
+  },
+  {
+    "id": "import-ai-import-ai-482-huawei-kernel-benchmarks-airborne-drone-detect",
+    "headline": "Import AI 482: Huawei kernel benchmarks; airborne drone detection; and a national lab's AI science benchmark",
+    "source": "Import AI",
+    "url": "https://importai.substack.com/p/import-ai-482-huawei-kernel-benchmarks",
+    "publishedAt": "2026-11-23T14:11:17.000Z",
+    "topic": "AI",
+    "summary": "Could the scientific method be emergent?",
+    "imageUrl": "https://substackcdn.com/image/fetch/$s_!3yYS!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd6d17996-2bef-40a4-abe3-be72a0e8a227_258x258.png"
+  },
+  {
+    "id": "last-week-in-ai-last-week-in-ai-348-ipo-correction-new-gpts-and-geminis-nvid",
+    "headline": "Last Week in AI #348 - IPO->Correction, new GPTs and Geminis, Nvidia’s Fate",
+    "source": "Last Week in AI",
+    "url": "https://lastweekin.ai/p/last-week-in-ai-348-ipo-correction",
+    "publishedAt": "2026-11-21T08:41:43.000Z",
+    "topic": "LLM",
+    "summary": "Anthropic's $81B IPO, AI stocks enter a correction, Huang resigns from Nvidia, Trump and Xi agree on military AI",
+    "imageUrl": "https://substackcdn.com/image/fetch/$s_!RcOW!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe937cf00-17ca-41fb-866c-fd971727d6c6_3366x1906.png"
   },
   {
     "id": "openai-hebbia-sees-improvements-in-financial-research-with-gpt-6-as",
@@ -269,6 +193,16 @@
     "topic": "LLM"
   },
   {
+    "id": "import-ai-import-ai-481-ai-sub-contractors-a-wet-lab-for-ai-and-subter",
+    "headline": "Import AI 481: AI sub-contractors; a wet lab for AI; and subterfuge during development",
+    "source": "Import AI",
+    "url": "https://importai.substack.com/p/import-ai-481-ai-sub-contractors",
+    "publishedAt": "2026-11-16T14:01:15.000Z",
+    "topic": "AI",
+    "summary": "Plus: CucumberVision!",
+    "imageUrl": "https://substackcdn.com/image/fetch/$s_!3yYS!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd6d17996-2bef-40a4-abe3-be72a0e8a227_258x258.png"
+  },
+  {
     "id": "ahead-of-ai-understanding-positional-embeddings-in-modern-llms",
     "headline": "Understanding Positional Embeddings in Modern LLMs",
     "source": "Ahead of AI",
@@ -285,6 +219,16 @@
     "url": "https://huggingface.co/blog/ibm-granite/llmon-an-llm-native-markup-language-now-in-granite",
     "publishedAt": "2026-11-12T19:07:35.000Z",
     "topic": "LLM"
+  },
+  {
+    "id": "last-week-in-ai-last-week-month-in-ai-347-nvidia-s-spy-anthropic-s-1-4t-ipo-",
+    "headline": "Last Week (Month) in AI #347 - Nvidia's spy, Anthropic's $1.4T IPO, AI's blue wave",
+    "source": "Last Week in AI",
+    "url": "https://lastweekin.ai/p/last-week-month-in-ai-347-nvidias",
+    "publishedAt": "2026-11-11T14:21:42.000Z",
+    "topic": "Cost",
+    "summary": "Catching up on five weeks: Huang under investigation, Anthropic and OpenAI priced at $1.4T and $1.25T as spending stalls, Anthropic warns it may be nearing recursive self-improvement, Gemini 4 Carbon",
+    "imageUrl": "https://substackcdn.com/image/fetch/$s_!N5MW!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2ea61f46-93d0-4d43-a74b-5751a649daba_1720x980.png"
   },
   {
     "id": "qdrant-blog-how-to-run-an-embedding-model-on-bare-metal",
@@ -312,12 +256,32 @@
     "topic": "Environment"
   },
   {
+    "id": "import-ai-import-ai-480-self-sustaining-space-economies-ai-for-science",
+    "headline": "Import AI 480: Self-sustaining space economies; AI for science progress, and Meta builds perfect hands for a superintelligence",
+    "source": "Import AI",
+    "url": "https://importai.substack.com/p/import-ai-480-self-sustaining-space",
+    "publishedAt": "2026-11-09T13:31:34.000Z",
+    "topic": "AI",
+    "summary": "When do you think we'll have robots on the moon?",
+    "imageUrl": "https://substackcdn.com/image/fetch/$s_!3yYS!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd6d17996-2bef-40a4-abe3-be72a0e8a227_258x258.png"
+  },
+  {
     "id": "hugging-face-blog-cwe-bench-v2-more-coverage-quality-and-transparency",
     "headline": "CWE-bench v2: More coverage, quality, and transparency",
     "source": "Hugging Face Blog",
     "url": "https://huggingface.co/blog/cwe-bench",
     "publishedAt": "2026-11-03T00:00:00.000Z",
     "topic": "RAG"
+  },
+  {
+    "id": "import-ai-import-ai-479-spacewar-low-latency-tasks-versus-llms-genie-4",
+    "headline": "Import AI 479: Spacewar; low-latency tasks versus LLMs; Genie 4",
+    "source": "Import AI",
+    "url": "https://importai.substack.com/p/import-ai-479-spacewar-low-latency",
+    "publishedAt": "2026-11-02T14:30:54.000Z",
+    "topic": "LLM",
+    "summary": "What do LLMs think about vision models?",
+    "imageUrl": "https://substackcdn.com/image/fetch/$s_!3yYS!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd6d17996-2bef-40a4-abe3-be72a0e8a227_258x258.png"
   },
   {
     "id": "weaviate-blog-weaviate-1-40-release",
@@ -335,6 +299,16 @@
     "url": "https://deepmind.google/blog/gemini-4-carbon-our-next-frontier-model/",
     "publishedAt": "2026-10-28T17:00:58.000Z",
     "topic": "Environment"
+  },
+  {
+    "id": "import-ai-import-ai-478-math-for-alignment-programbench-and-mirendil-s",
+    "headline": "Import AI 478: Math for alignment; ProgramBench; and Mirendil shows what RSI means",
+    "source": "Import AI",
+    "url": "https://importai.substack.com/p/import-ai-478-math-for-alignment",
+    "publishedAt": "2026-10-26T12:31:52.000Z",
+    "topic": "AI",
+    "summary": "What is “night” to a machine?",
+    "imageUrl": "https://substackcdn.com/image/fetch/$s_!3yYS!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd6d17996-2bef-40a4-abe3-be72a0e8a227_258x258.png"
   },
   {
     "id": "ahead-of-ai-building-reasoning-models-from-the-ground-up-a-full-video-co",
@@ -399,6 +373,16 @@
     "summary": "Learn how OpenAI built ChatGPT’s LLM-powered ad stack to understand conversational intent, keep ads separate from answers, and deliver relevant ads at scale."
   },
   {
+    "id": "import-ai-import-ai-477-in-which-i-tell-the-imf-the-singularity-has-be",
+    "headline": "Import AI 477: In which I tell the IMF the Singularity has begun",
+    "source": "Import AI",
+    "url": "https://importai.substack.com/p/import-ai-477-in-which-i-tell-the",
+    "publishedAt": "2026-10-19T12:31:37.000Z",
+    "topic": "AI",
+    "summary": "What do you think?",
+    "imageUrl": "https://substack-post-media.s3.amazonaws.com/public/images/bab50107-8241-4342-a473-f546f17cf9a4_1826x1084.png"
+  },
+  {
     "id": "qdrant-blog-ultrabert-fits-32k-tokens-in-one-vector-rip-chunking",
     "headline": "UltraBERT Fits 32K Tokens in One Vector. RIP Chunking?",
     "source": "Qdrant Blog",
@@ -432,6 +416,16 @@
     "topic": "LLM"
   },
   {
+    "id": "last-week-in-ai-last-week-in-ai-346-719-math-manuscripts-2-western-open-mode",
+    "headline": "Last Week in AI #346 - 719 math manuscripts, 2 Western open models, 1 more safety resignation",
+    "source": "Last Week in AI",
+    "url": "https://lastweekin.ai/p/last-week-in-ai-346-719-math-manuscripts",
+    "publishedAt": "2026-10-09T05:06:58.000Z",
+    "topic": "AI",
+    "summary": "OpenAI publishes hundreds of math proofs from unreleased frontier model, Mistral and Reflection AI launch open-weight models to rival China, and more!",
+    "imageUrl": "https://substackcdn.com/image/fetch/$s_!R3QU!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fba131027-ff6e-428d-8c3c-29d44aa8ddcd_1128x780.png"
+  },
+  {
     "id": "deepmind-blog-embeddinggemma-2-an-open-lightweight-multimodal-embedding-mo",
     "headline": "EmbeddingGemma 2: an open, lightweight multimodal embedding model",
     "source": "DeepMind Blog",
@@ -447,6 +441,25 @@
     "publishedAt": "2026-10-06T00:00:00.000Z",
     "topic": "RAG",
     "summary": "Google&rsquo;s new EmbeddingGemma 2 can run on a phone. The model travels light. The vectors need their own suitcase. At 10 million documents, full-size float32 vectors alone take 30.7 GB of RAM. We got early access ahea"
+  },
+  {
+    "id": "last-week-in-ai-lwiai-podcast-258-opus-5-5-sol-and-luna-muse-deepseek-v4-1-f",
+    "headline": "LWiAI Podcast #258 - Opus 5.5, Sol and Luna, Muse, DeepSeek-V4.1-Flash, Xi",
+    "source": "Last Week in AI",
+    "url": "https://lastweekin.ai/p/lwiai-podcast-258-opus-55-sol-and",
+    "publishedAt": "2026-10-03T07:32:03.000Z",
+    "topic": "Cost",
+    "summary": "(Belated post :/ ) Anthropic releases Opus 5.5 with lower prices and Fable-level performance, OpenAI launches GPT-6 Sol and Luna, boasting lower cost and fewer mistakes"
+  },
+  {
+    "id": "last-week-in-ai-last-week-in-ai-345-5-new-models-9-misalignment-incidents-so",
+    "headline": "Last Week in AI #345 - 5 new models, 9 misalignment incidents, some Dots",
+    "source": "Last Week in AI",
+    "url": "https://lastweekin.ai/p/last-week-in-ai-345-5-new-models",
+    "publishedAt": "2026-09-30T11:23:54.000Z",
+    "topic": "Cost",
+    "summary": "Anthropic and OpenAI race to release smarter and cheaper models, OpenAI discloses nine misalignment incidents, and more!",
+    "imageUrl": "https://substackcdn.com/image/fetch/$s_!DNBq!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7c4469ba-7850-43e0-a582-d155f7d08ae0_2048x1270.jpeg"
   },
   {
     "id": "ahead-of-ai-language-models-for-text-classification-from-bag-of-words-to",
@@ -468,6 +481,15 @@
     "summary": "As query traffic grows, so does the compute bill for embedding it. On a low-power device, a large model may not fit in memory. A smaller query model could reduce that cost, but switching usually means re-embedding the co"
   },
   {
+    "id": "last-week-in-ai-lwiai-podcast-257-gpt-6-astra-ai-extinction-security-inciden",
+    "headline": "LWiAI Podcast #257 - GPT 6 Astra, AI Extinction, Security Incidents",
+    "source": "Last Week in AI",
+    "url": "https://lastweekin.ai/p/lwiai-podcast-257-gpt-6-astra-ai",
+    "publishedAt": "2026-09-24T09:12:28.000Z",
+    "topic": "LLM",
+    "summary": "A belated discussion of Astra’s release, a bunch of AI incidents, and the broader situation we are in with regards to AI safety."
+  },
+  {
     "id": "qdrant-blog-how-lucy-built-a-source-of-truth-retrieval-layer-for-2-8m-se",
     "headline": "How Lucy Built a Source-of-Truth Retrieval Layer for 2.8M+ SEC and DART Filings with Qdrant",
     "source": "Qdrant Blog",
@@ -475,6 +497,16 @@
     "publishedAt": "2026-09-21T00:00:00.000Z",
     "topic": "RAG",
     "summary": "Lucy builds data infrastructure for financial AI. The company turns large-scale regulatory filings from the U.S. Securities and Exchange Commission (SEC) EDGAR system and Korea&rsquo;s DART disclosure system into structu"
+  },
+  {
+    "id": "last-week-in-ai-last-week-in-ai-344-navier-stokes-pacing-the-frontier-ai-mis",
+    "headline": "Last Week in AI #344 - Navier–Stokes, Pacing the Frontier, AI Misuse",
+    "source": "Last Week in AI",
+    "url": "https://lastweekin.ai/p/last-week-in-ai-344-navierstokes",
+    "publishedAt": "2026-09-17T08:02:55.000Z",
+    "topic": "AI",
+    "summary": "OpenAI claims a Millennium Prize proof amid a feud with mathematicians, Anthropic's CEO calls to pace the frontier, extinction warnings spur a regulation push, and more!",
+    "imageUrl": "https://substackcdn.com/image/fetch/$s_!8O1b!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4e0a37b2-d2dd-46ec-8a9b-2526c35b5a86_1254x1254.webp"
   },
   {
     "id": "openai-rapidly-scaling-online-storage-to-serve-over-1-billion-chatg",
