@@ -1,5 +1,32 @@
 [
   {
+    "id": "aws-machine-learning-blog-best-practices-for-reducing-image-summarization-costs-with-p",
+    "headline": "Best practices for reducing image summarization costs with prompt engineering strategies",
+    "source": "AWS Machine Learning Blog",
+    "url": "https://aws.amazon.com/blogs/machine-learning/best-practices-for-reducing-image-summarization-costs-with-prompt-engineering-strategies/",
+    "publishedAt": "2026-12-07T16:20:50.000Z",
+    "topic": "Cost",
+    "summary": "These prompt engineering strategies reduced image summarization inference costs while improving quality: task decomposition, anti-fabrication guardrails, and tier-specific prompt tuning. The post also shares a multi-judg"
+  },
+  {
+    "id": "aws-machine-learning-blog-how-to-use-prompt-caching-for-llms-on-amazon-sagemaker-ai",
+    "headline": "How to use prompt caching for LLMs on Amazon SageMaker AI",
+    "source": "AWS Machine Learning Blog",
+    "url": "https://aws.amazon.com/blogs/machine-learning/how-to-use-prompt-caching-for-llms-on-amazon-sagemaker-ai/",
+    "publishedAt": "2026-12-07T16:19:03.000Z",
+    "topic": "LLM",
+    "summary": "Prompt caching is a property of the inference engine, not only a managed-API feature. This post shows how to turn on SGLang prefix caching for open-weight LLMs on Amazon SageMaker AI, and measures the time-to-first-token"
+  },
+  {
+    "id": "aws-machine-learning-blog-how-carbon-arc-builds-data-pipelines-in-hours-with-amazon-be",
+    "headline": "How Carbon Arc builds data pipelines in hours with Amazon Bedrock AgentCore",
+    "source": "AWS Machine Learning Blog",
+    "url": "https://aws.amazon.com/blogs/machine-learning/how-carbon-arc-builds-data-pipelines-in-hours-with-amazon-bedrock-agentcore/",
+    "publishedAt": "2026-12-07T16:03:32.000Z",
+    "topic": "Environment",
+    "summary": "Carbon Arc, a data-infrastructure startup, used Amazon Bedrock AgentCore to turn pipeline onboarding from a median of 59 days of hand-written code into a single automated run of about two and a half hours. Engineers now "
+  },
+  {
     "id": "simon-willison-s-blog-llm-ui-smells-how-to-avoid-them",
     "headline": "LLM UI Smells & How to Avoid Them",
     "source": "Simon Willison's Blog",
@@ -7,6 +34,150 @@
     "publishedAt": "2026-12-07T05:33:18.000Z",
     "topic": "LLM",
     "summary": "LLM UI Smells &amp; How to Avoid Them Everyone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", etc . The more you lean into tools like Claude to help with UI desi"
+  },
+  {
+    "id": "arxiv-cs-cl-when-continuous-latent-reasoning-fails-a-controlled-study-of",
+    "headline": "When Continuous Latent Reasoning Fails: A Controlled Study of Representation Collapse",
+    "source": "arXiv (cs.CL)",
+    "url": "https://arxiv.org/abs/2612.06444",
+    "publishedAt": "2026-12-07T05:00:00.000Z",
+    "topic": "Cost",
+    "summary": "Large language models can solve multi-step problems with explicit chain-of-thought reasoning, but generating these extra tokens makes inference slow and expensive, especially when an LLM processes many records in a big d"
+  },
+  {
+    "id": "arxiv-cs-cl-evidential-graph-reasoning-for-llm-factuality-a-belief-funct",
+    "headline": "Evidential Graph Reasoning for LLM Factuality: A Belief-Function Fusion of Retrieved Triples",
+    "source": "arXiv (cs.CL)",
+    "url": "https://arxiv.org/abs/2612.06456",
+    "publishedAt": "2026-12-07T05:00:00.000Z",
+    "topic": "RAG",
+    "summary": "In claim verification, retrieval-augmented generation (RAG) reduces hallucination by supplying external context, but the retrieved evidence is combined inside the model's generation, so each fact's influence on the verdi"
+  },
+  {
+    "id": "arxiv-cs-cl-same-diagnosis-different-evidence-maps-a-rashomon-effect-in-",
+    "headline": "Same Diagnosis, Different Evidence Maps: A \"Rashomon Effect\" in Clinical Evidence Appraisal",
+    "source": "arXiv (cs.CL)",
+    "url": "https://arxiv.org/abs/2612.06563",
+    "publishedAt": "2026-12-07T05:00:00.000Z",
+    "topic": "LLM",
+    "summary": "Agreement on a correct diagnosis can conceal disagreement about the evidence supporting it. We examine this gap across eight large language models on diagnosis questions from MedQA and MedMCQA. Using Script Concordance T"
+  },
+  {
+    "id": "arxiv-cs-cl-evaluating-the-efficacy-of-emotion-steering-in-large-languag",
+    "headline": "Evaluating the Efficacy of Emotion Steering in Large Language Model-Based Virtual Patients",
+    "source": "arXiv (cs.CL)",
+    "url": "https://arxiv.org/abs/2612.06575",
+    "publishedAt": "2026-12-07T05:00:00.000Z",
+    "topic": "LLM",
+    "summary": "Clinical communication training requires learners to recognize and respond to patients' emotional cues. Large language model (LLM)-based virtual patients offer scalable opportunities to practice with different emotional "
+  },
+  {
+    "id": "arxiv-cs-cl-embedding-initialization-from-pre-trained-language-models-pr",
+    "headline": "Embedding Initialization from Pre-trained Language Models: Procrustes-Aligned Embeddings for Improved Training",
+    "source": "arXiv (cs.CL)",
+    "url": "https://arxiv.org/abs/2612.06578",
+    "publishedAt": "2026-12-07T05:00:00.000Z",
+    "topic": "LLM",
+    "summary": "Large Language Models (LLMs) have grown in popularity since 2022. During this time, many different model architectures have been explored and many more models have been trained. Training these models comes with significa"
+  },
+  {
+    "id": "arxiv-cs-cl-the-selection-rule-can-reverse-llm-abliteration-tool-compari",
+    "headline": "The Selection Rule Can Reverse LLM Abliteration Tool Comparisons: A Case Study of Heretic 1.x and 2.0 on Qwen2.5",
+    "source": "arXiv (cs.CL)",
+    "url": "https://arxiv.org/abs/2612.06691",
+    "publishedAt": "2026-12-07T05:00:00.000Z",
+    "topic": "LLM",
+    "summary": "Abliteration tools remove refusal from open-weight large language models (LLMs) by weight editing, and the released model is chosen from a search by a selection rule that caps its divergence from the original. Tools are "
+  },
+  {
+    "id": "arxiv-cs-cl-reranking-misses-the-bridge-diagnosing-multi-hop-rag-failure",
+    "headline": "Reranking Misses the Bridge: Diagnosing Multi-Hop RAG Failures with Grounded-Bridge Reranking",
+    "source": "arXiv (cs.CL)",
+    "url": "https://arxiv.org/abs/2612.06892",
+    "publishedAt": "2026-12-07T05:00:00.000Z",
+    "topic": "RAG",
+    "summary": "Retrieval-augmented generation (RAG) has become the standard recipe for knowledge-intensive question answering, and its hardest setting is multi-hop QA, where evidence must be chained across passages. However, the rerank"
+  },
+  {
+    "id": "arxiv-cs-cl-rsr-edit-suppressing-contextual-knowledge-rollback-via-stage",
+    "headline": "RSR-Edit: Suppressing Contextual Knowledge Rollback via Stage-Specific Refinement",
+    "source": "arXiv (cs.CL)",
+    "url": "https://arxiv.org/abs/2612.06917",
+    "publishedAt": "2026-12-07T05:00:00.000Z",
+    "topic": "LLM",
+    "summary": "Knowledge editing updates specific factual associations in large language models without full retraining. In deployment, prompts may include contexts that mention outdated facts. Under such conditions, an edited model ma"
+  },
+  {
+    "id": "arxiv-cs-ir-ranking-beyond-retrieval-bounded-personalization-llm-reranki",
+    "headline": "Ranking Beyond Retrieval: Bounded Personalization, LLM Reranking and Exact-Name Resolution for Enterprise MCP Tool Discovery",
+    "source": "arXiv (cs.IR)",
+    "url": "https://arxiv.org/abs/2612.06553",
+    "publishedAt": "2026-12-07T05:00:00.000Z",
+    "topic": "RAG",
+    "summary": "Enterprise gateways for the Model Context Protocol (MCP) expose thousands of tools behind one endpoint, so LLM agents must find tools by search. Our earlier work, SCOUT, showed that hybrid sparse and dense retrieval cuts"
+  },
+  {
+    "id": "arxiv-cs-ir-chunkingvdr-bridging-page-level-and-token-level-visual-docum",
+    "headline": "ChunkingVDR: Bridging Page-Level and Token-Level Visual Document Retrieval with Structured Page Chunks",
+    "source": "arXiv (cs.IR)",
+    "url": "https://arxiv.org/abs/2612.07150",
+    "publishedAt": "2026-12-07T05:00:00.000Z",
+    "topic": "RAG",
+    "summary": "Visual Document Retrieval (VDR) builds retrieval systems by encoding page image into embedding with vision-language models. Existing methods face a fundamental trade-off. Token-level multi-vector models enable fine-grain"
+  },
+  {
+    "id": "arxiv-cs-ir-llm-enhanced-multi-hypergraph-diffusion-network-for-api-reco",
+    "headline": "LLM-Enhanced Multi-Hypergraph Diffusion Network for API Recommendation",
+    "source": "arXiv (cs.IR)",
+    "url": "https://arxiv.org/abs/2612.07840",
+    "publishedAt": "2026-12-07T05:00:00.000Z",
+    "topic": "LLM",
+    "summary": "Web API recommendation aims to identify APIs that satisfy mashup requirements, thereby improving service discovery and composition efficiency. However, achieving accurate API recommendation still faces three main limitat"
+  },
+  {
+    "id": "arxiv-cs-ir-edgevdb-a-324-kb-vector-database-for-sub-millisecond-on-devi",
+    "headline": "EdgeVDB: A 324 KB Vector Database for Sub-Millisecond On-Device RAG",
+    "source": "arXiv (cs.IR)",
+    "url": "https://arxiv.org/abs/2612.07423",
+    "publishedAt": "2026-12-07T05:00:00.000Z",
+    "topic": "RAG",
+    "summary": "Retrieval-augmented generation is moving onto phones and other edge devices, where the retrieval layer must fit in a small binary, run without a server, and perform well on mobile processors. We present EdgeVDB, an open-"
+  },
+  {
+    "id": "arxiv-cs-ir-vision-language-identity-reranking-for-text-to-image-person-",
+    "headline": "Vision-Language Identity Reranking for Text-to-Image Person Retrieval",
+    "source": "arXiv (cs.IR)",
+    "url": "https://arxiv.org/abs/2612.07762",
+    "publishedAt": "2026-12-07T05:00:00.000Z",
+    "topic": "RAG",
+    "summary": "Text-to-image person retrieval (TIPR) searches a gallery for every image of a person described in natural language. A description is written from a single image, so other views of the person may hide some described attri"
+  },
+  {
+    "id": "arxiv-cs-ir-spike-hijacking-in-late-interaction-retrieval",
+    "headline": "Spike Hijacking in Late-Interaction Retrieval",
+    "source": "arXiv (cs.IR)",
+    "url": "https://arxiv.org/abs/2604.05253",
+    "publishedAt": "2026-12-07T05:00:00.000Z",
+    "topic": "RAG",
+    "summary": "Late-interaction retrievers score a document with hard maximum similarity (MaxSim): each query token keeps only its best-matching document patch. We study how this rule shapes training and what it exposes to attack. In a"
+  },
+  {
+    "id": "arxiv-cs-ir-local-to-global-sentence-level-graph-reranking-for-scientifi",
+    "headline": "Local-to-Global Sentence-Level Graph Reranking for Scientific Synthesis",
+    "source": "arXiv (cs.IR)",
+    "url": "https://arxiv.org/abs/2608.30525",
+    "publishedAt": "2026-12-07T05:00:00.000Z",
+    "topic": "RAG",
+    "summary": "Retrieval-augmented scientific synthesis aims to answer complex research questions by integrating information from multiple papers into comprehensive and well-grounded responses. Since the generator can only synthesize t"
+  },
+  {
+    "id": "arxiv-cs-ir-granite-embedding-vision-r2",
+    "headline": "Granite Embedding Vision R2",
+    "source": "arXiv (cs.IR)",
+    "url": "https://arxiv.org/abs/2611.35217",
+    "publishedAt": "2026-12-07T05:00:00.000Z",
+    "topic": "RAG",
+    "summary": "We introduce granite-embedding-748m-vision-r2, a 748M-parameter multilingual embedding model that makes visual document retrieval practical at enterprise scale. It retrieves page images directly from text queries without"
   },
   {
     "id": "simon-willison-s-blog-datasette-llm-0-2a0",
@@ -53,15 +224,6 @@
     "topic": "Cost"
   },
   {
-    "id": "aws-machine-learning-blog-navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-ama",
-    "headline": "Navigating EU AI Act requirements for LLM fine-tuning on Amazon SageMaker AI",
-    "source": "AWS Machine Learning Blog",
-    "url": "https://aws.amazon.com/blogs/machine-learning/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai/",
-    "publishedAt": "2026-11-30T18:55:54.000Z",
-    "topic": "LLM",
-    "summary": "In this post, we show you how to set up FLOPs tracking during LLM fine-tuning using the open source Fine-Tuning FLOPs Meter toolkit on Amazon SageMaker AI. You learn how to determine your compliance status with a single "
-  },
-  {
     "id": "simon-willison-s-blog-code-driven-ai-illustrations-are-more-useful-than-images-fro",
     "headline": "Code-driven AI illustrations are more useful than images from dedicated image models",
     "source": "Simon Willison's Blog",
@@ -69,24 +231,6 @@
     "publishedAt": "2026-11-28T17:45:40.000Z",
     "topic": "LLM",
     "summary": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to crea"
-  },
-  {
-    "id": "aws-machine-learning-blog-cut-self-hosted-llm-cost-and-latency-with-the-distributed-kv",
-    "headline": "Cut self-hosted LLM cost and latency with the distributed KV caching agent skill",
-    "source": "AWS Machine Learning Blog",
-    "url": "https://aws.amazon.com/blogs/machine-learning/cut-self-hosted-llm-cost-and-latency-with-the-distributed-kv-caching-agent-skill/",
-    "publishedAt": "2026-11-21T00:14:26.000Z",
-    "topic": "Cost",
-    "summary": "Self-hosting LLMs on GPUs means paying to recompute the same context on every turn. Distributed KV caching with Amazon ElastiCache can cut inference cost by up to 40% and time to first token by up to 80%. This post walks"
-  },
-  {
-    "id": "aws-machine-learning-blog-amazon-sagemaker-inference-2026-launches-in-review-part-2",
-    "headline": "Amazon SageMaker Inference: 2026 launches in review, part 2",
-    "source": "AWS Machine Learning Blog",
-    "url": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-inference-2026-launches-in-review-part-2/",
-    "publishedAt": "2026-11-20T00:34:07.000Z",
-    "topic": "LLM",
-    "summary": "This second installment reviews 13 more Amazon SageMaker AI inference launches from 2026, spanning configuration recommendations, fitting more models onto each GPU, serving models too large for one instance, cross-Region"
   },
   {
     "id": "openai-hebbia-sees-improvements-in-financial-research-with-gpt-6-as",
