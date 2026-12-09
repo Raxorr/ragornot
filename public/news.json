@@ -1,83 +1,83 @@
 [
   {
+    "id": "arxiv-cs-cl-reflex-guard-a-low-latency-guardrail-for-llm-prompt-safety-u",
+    "headline": "Reflex-Guard: A Low-Latency Guardrail for LLM Prompt Safety Using Dense Semantic Embeddings",
+    "source": "arXiv (cs.CL)",
+    "url": "https://arxiv.org/abs/2612.11742",
+    "publishedAt": "2026-12-09T05:00:00.000Z",
+    "topic": "LLM",
+    "summary": "Large Language Models (LLMs) deployed in real-world applications face prompts crafted to bypass their safety controls. Generative guardrails, such as LLM-based moderators and cloud moderation APIs, detect adversarial con"
+  },
+  {
+    "id": "arxiv-cs-cl-where-decisions-end-and-generation-begins-discriminative-dec",
+    "headline": "Where Decisions End and Generation Begins: Discriminative Decision Primitives for Medical Agents",
+    "source": "arXiv (cs.CL)",
+    "url": "https://arxiv.org/abs/2612.11744",
+    "publishedAt": "2026-12-09T05:00:00.000Z",
+    "topic": "LLM",
+    "summary": "Agents built on large language models (LLMs) handle almost every intermediate step by generating text, even when the step only requires a choice among a few options, such as which tool to call, whether the evidence suffi"
+  },
+  {
+    "id": "arxiv-cs-cl-impact-measuring-conditional-workflow-responses-to-single-sp",
+    "headline": "IMPACT: Measuring Conditional Workflow Responses to Single-Span Model Substitution in Stateful LLM Agents",
+    "source": "arXiv (cs.CL)",
+    "url": "https://arxiv.org/abs/2612.11747",
+    "publishedAt": "2026-12-09T05:00:00.000Z",
+    "topic": "Cost",
+    "summary": "Selectively replacing individual language-model invocations with smaller models can reduce inference cost in LLM agents. Yet an agent call is not an independent request: its output can alter subsequent actions, state tra"
+  },
+  {
+    "id": "arxiv-cs-cl-agents-in-the-archive-does-an-agentic-loop-improve-llm-trans",
+    "headline": "Agents in the Archive: Does an Agentic Loop Improve LLM Transcription and Extraction of Historical Print?",
+    "source": "arXiv (cs.CL)",
+    "url": "https://arxiv.org/abs/2612.11774",
+    "publishedAt": "2026-12-09T05:00:00.000Z",
+    "topic": "LLM",
+    "summary": "When digitizing historical sources with Large Language Models, researchers usually let the model process a page in one request. But does performance improve if the model checks its output against the page? I introduce Ma"
+  },
+  {
+    "id": "arxiv-cs-cl-interpretable-specifications-for-sequential-refinement-of-ll",
+    "headline": "Interpretable Specifications for Sequential Refinement of LLM Output",
+    "source": "arXiv (cs.CL)",
+    "url": "https://arxiv.org/abs/2612.11784",
+    "publishedAt": "2026-12-09T05:00:00.000Z",
+    "topic": "LLM",
+    "summary": "Cross-lingual deployment of large language models requires adapting task instructions across languages, potentially inducing instruction interpretation drift: the loss of constraints, required elements, and prohibitions "
+  },
+  {
+    "id": "arxiv-cs-cl-flashmem-bridging-agent-memory-and-efficient-llm-inference",
+    "headline": "FlashMEM: Bridging Agent Memory and Efficient LLM Inference",
+    "source": "arXiv (cs.CL)",
+    "url": "https://arxiv.org/abs/2612.11982",
+    "publishedAt": "2026-12-09T05:00:00.000Z",
+    "topic": "LLM",
+    "summary": "LLM agents increasingly face long-horizon tasks requiring sustained reasoning over extended interaction histories. What agents need to remember depends on what they will be asked, yet memory must be constructed well in a"
+  },
+  {
+    "id": "arxiv-cs-cl-bridge-a-bias-register-integrated-dataset-for-generalized-ev",
+    "headline": "BRIDGE: A Bias Register-Integrated Dataset for Generalized Evaluation of LLM Bias Detection",
+    "source": "arXiv (cs.CL)",
+    "url": "https://arxiv.org/abs/2612.12091",
+    "publishedAt": "2026-12-09T05:00:00.000Z",
+    "topic": "LLM",
+    "summary": "Large Language Models (LLMs) are increasingly being used to identify discriminatory or harmful language in institutional settings, where text is often formal, legalistic, and policy-oriented. However, existing bias evalu"
+  },
+  {
+    "id": "arxiv-cs-cl-llm-capability-is-not-a-scalar-measuring-the-shape-of-reason",
+    "headline": "LLM Capability Is Not a Scalar: Measuring the Shape of Reasoning-Model Behavior with Path Consistency and Sampling Fingerprints",
+    "source": "arXiv (cs.CL)",
+    "url": "https://arxiv.org/abs/2612.12138",
+    "publishedAt": "2026-12-09T05:00:00.000Z",
+    "topic": "LLM",
+    "summary": "Reasoning models are compared almost entirely by a single accuracy number, typically Pass@1 on a benchmark. But this number is a lossy projection: it collapses how a model produces an answer down to whether its first att"
+  },
+  {
     "id": "hugging-face-blog-specter3-embeddings-for-scientific-search-and-patent-retriev",
     "headline": "SPECTER3: Embeddings for scientific search and patent retrieval",
     "source": "Hugging Face Blog",
     "url": "https://huggingface.co/blog/allenai/specter3",
     "publishedAt": "2026-12-08T20:06:21.000Z",
     "topic": "RAG"
-  },
-  {
-    "id": "arxiv-cs-cl-learning-set-valued-generation-for-language-models-through-s",
-    "headline": "Learning Set-Valued Generation for Language Models through Structured Deliberation and Attribution",
-    "source": "arXiv (cs.CL)",
-    "url": "https://arxiv.org/abs/2612.08167",
-    "publishedAt": "2026-12-08T05:00:00.000Z",
-    "topic": "LLM",
-    "summary": "Reinforcement learning with verifiable rewards (RLVR) improves the reasoning capabilities of large language models through outcome-based supervision and has achieved substantial success on tasks with a single verifiable "
-  },
-  {
-    "id": "arxiv-cs-cl-prompt2adapter-from-a-task-description-to-a-system-1-5-adapt",
-    "headline": "prompt2adapter: From a Task Description to a System 1.5 Adapter",
-    "source": "arXiv (cs.CL)",
-    "url": "https://arxiv.org/abs/2612.08325",
-    "publishedAt": "2026-12-08T05:00:00.000Z",
-    "topic": "LLM",
-    "summary": "We present prompt2adapter, a system that turns a task's description and a handful of labeled examples into a LoRA and an activated LoRA on the model an LLM application already serves. Such tasks are usually done by promp"
-  },
-  {
-    "id": "arxiv-cs-cl-measuring-systems-frailty-in-llm-based-clinical-tools-a-labe",
-    "headline": "Measuring Systems Frailty in LLM-Based Clinical Tools: A Label-Free Framework for Detecting Interpretive Instability, Applied to ARDS Factor Extraction",
-    "source": "arXiv (cs.CL)",
-    "url": "https://arxiv.org/abs/2612.08335",
-    "publishedAt": "2026-12-08T05:00:00.000Z",
-    "topic": "LLM",
-    "summary": "Large language models (LLMs) increasingly extract structured clinical information from free text using domain expert-authored natural-language specifications, yet repeated application of the same specification to the sam"
-  },
-  {
-    "id": "arxiv-cs-cl-creativetrace-benchmarking-the-provenance-of-ideas-in-long-m",
-    "headline": "CreativeTrace: Benchmarking the Provenance of Ideas in Long Multi-Party Deliberation",
-    "source": "arXiv (cs.CL)",
-    "url": "https://arxiv.org/abs/2612.08376",
-    "publishedAt": "2026-12-08T05:00:00.000Z",
-    "topic": "LLM",
-    "summary": "As Large Language Models (LLMs) take part in human co-creation and group decision-making, they must be able to trace where an idea came from and what became of it. However, current evaluations of LLM creativity focus on "
-  },
-  {
-    "id": "arxiv-cs-cl-what-llm-agreement-can-and-cannot-do-for-grammatical-error-c",
-    "headline": "What LLM Agreement Can and Cannot Do for Grammatical Error Correction: Corpus Construction and Reference-Based Evaluation",
-    "source": "arXiv (cs.CL)",
-    "url": "https://arxiv.org/abs/2612.08502",
-    "publishedAt": "2026-12-08T05:00:00.000Z",
-    "topic": "Cost",
-    "summary": "Multiple large language models (LLMs) can now correct the same learner text at little cost. When they agree, how useful is that agreement for building grammatical error correction corpora and the references used to evalu"
-  },
-  {
-    "id": "arxiv-cs-cl-udgames-v1-verifying-the-grammar-of-user-and-llm-generated-t",
-    "headline": "UDGames v1: Verifying the Grammar of User and LLM-Generated Text with Universal Dependencies for Low-Resource Language-Learning Games",
-    "source": "arXiv (cs.CL)",
-    "url": "https://arxiv.org/abs/2612.08544",
-    "publishedAt": "2026-12-08T05:00:00.000Z",
-    "topic": "LLM",
-    "summary": "LLMs are fluent in high-resource languages but linguistically unreliable in low-resource ones, which limits applications that depend on correct grammar. We present UDGames v1, an open-source framework that uses Universal"
-  },
-  {
-    "id": "arxiv-cs-cl-finauditor-a-proactive-traceable-auditor-for-assessing-finan",
-    "headline": "FinAuditor: A Proactive Traceable Auditor for Assessing Financial Decision Credibility and Report Quality",
-    "source": "arXiv (cs.CL)",
-    "url": "https://arxiv.org/abs/2612.08550",
-    "publishedAt": "2026-12-08T05:00:00.000Z",
-    "topic": "LLM",
-    "summary": "LLM-as-a-Judge is widely used for financial report assessment, but it often lacks proactive evidence seeking and traceable decision-making. We introduce FinAuditor, an agentic auditor that reframes financial report asses"
-  },
-  {
-    "id": "arxiv-cs-cl-pagorag-provenance-aware-graph-rag-with-test-time-adaptation",
-    "headline": "PAGORAG: Provenance-Aware Graph RAG with Test-Time Adaptation for Telecommunications",
-    "source": "arXiv (cs.CL)",
-    "url": "https://arxiv.org/abs/2612.08561",
-    "publishedAt": "2026-12-08T05:00:00.000Z",
-    "topic": "RAG",
-    "summary": "Telecommunications applications increasingly rely on question answering (QA) for standards interpretation, troubleshooting, and operational support. In these settings, answers must be correct, attributable, and compliant"
   },
   {
     "id": "simon-willison-s-blog-the-llm-cli-tool-with-reasoning-openai-endpoints-and-integra",
@@ -167,15 +167,6 @@
     "url": "https://weflayr.com/blog/prompt-caching-routing/",
     "publishedAt": "2026-12-01T16:20:39.000Z",
     "topic": "Cost"
-  },
-  {
-    "id": "simon-willison-s-blog-code-driven-ai-illustrations-are-more-useful-than-images-fro",
-    "headline": "Code-driven AI illustrations are more useful than images from dedicated image models",
-    "source": "Simon Willison's Blog",
-    "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-    "publishedAt": "2026-11-28T17:45:40.000Z",
-    "topic": "LLM",
-    "summary": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to crea"
   },
   {
     "id": "openai-hebbia-sees-improvements-in-financial-research-with-gpt-6-as",
