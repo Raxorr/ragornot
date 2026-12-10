@@ -1,5 +1,31 @@
 [
   {
+    "id": "qdrant-blog-astra-beat-embeddings-which-ones",
+    "headline": "Astra Beat Embeddings. Which Ones?",
+    "source": "Qdrant Blog",
+    "url": "https://qdrant.tech/blog/ai-written-search-vs-embeddings/",
+    "publishedAt": "2026-12-10T00:00:00.000Z",
+    "topic": "LLM",
+    "summary": "Jack Morris said on X that GPT-6.2 Astra hand-wrote vectors that beat prior state-of-the-art embedding models. I read &ldquo;hand-wrote vectors&rdquo; and thought of weight-space programming , where a model works directl"
+  },
+  {
+    "id": "simon-willison-s-blog-running-local-llms-like-qwen-inside-datasette-to-analyze-dat",
+    "headline": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
+    "source": "Simon Willison's Blog",
+    "url": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
+    "publishedAt": "2026-12-09T23:56:27.000Z",
+    "topic": "LLM",
+    "summary": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9) datasette-llama-server is a brand new plugin for Datasette that uses a llama-server subprocess (from llama.cpp ) to serve"
+  },
+  {
+    "id": "hacker-news-tinker-serving-thinky-s-hosted-inference-api-for-custom-fine",
+    "headline": "Tinker Serving: Thinky's hosted inference API for custom fine-tuned LLMs",
+    "source": "Hacker News",
+    "url": "https://tinker-docs.thinkingmachines.ai/tinker/serving/overview/",
+    "publishedAt": "2026-12-09T23:25:19.000Z",
+    "topic": "LLM"
+  },
+  {
     "id": "openai-how-much-water-and-electricity-does-ai-use",
     "headline": "How much water and electricity does AI use?",
     "source": "OpenAI",
@@ -7,150 +33,6 @@
     "publishedAt": "2026-12-09T09:00:00.000Z",
     "topic": "Environment",
     "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits."
-  },
-  {
-    "id": "arxiv-cs-cl-reflex-guard-a-low-latency-guardrail-for-llm-prompt-safety-u",
-    "headline": "Reflex-Guard: A Low-Latency Guardrail for LLM Prompt Safety Using Dense Semantic Embeddings",
-    "source": "arXiv (cs.CL)",
-    "url": "https://arxiv.org/abs/2612.11742",
-    "publishedAt": "2026-12-09T05:00:00.000Z",
-    "topic": "LLM",
-    "summary": "Large Language Models (LLMs) deployed in real-world applications face prompts crafted to bypass their safety controls. Generative guardrails, such as LLM-based moderators and cloud moderation APIs, detect adversarial con"
-  },
-  {
-    "id": "arxiv-cs-cl-where-decisions-end-and-generation-begins-discriminative-dec",
-    "headline": "Where Decisions End and Generation Begins: Discriminative Decision Primitives for Medical Agents",
-    "source": "arXiv (cs.CL)",
-    "url": "https://arxiv.org/abs/2612.11744",
-    "publishedAt": "2026-12-09T05:00:00.000Z",
-    "topic": "LLM",
-    "summary": "Agents built on large language models (LLMs) handle almost every intermediate step by generating text, even when the step only requires a choice among a few options, such as which tool to call, whether the evidence suffi"
-  },
-  {
-    "id": "arxiv-cs-cl-impact-measuring-conditional-workflow-responses-to-single-sp",
-    "headline": "IMPACT: Measuring Conditional Workflow Responses to Single-Span Model Substitution in Stateful LLM Agents",
-    "source": "arXiv (cs.CL)",
-    "url": "https://arxiv.org/abs/2612.11747",
-    "publishedAt": "2026-12-09T05:00:00.000Z",
-    "topic": "Cost",
-    "summary": "Selectively replacing individual language-model invocations with smaller models can reduce inference cost in LLM agents. Yet an agent call is not an independent request: its output can alter subsequent actions, state tra"
-  },
-  {
-    "id": "arxiv-cs-cl-agents-in-the-archive-does-an-agentic-loop-improve-llm-trans",
-    "headline": "Agents in the Archive: Does an Agentic Loop Improve LLM Transcription and Extraction of Historical Print?",
-    "source": "arXiv (cs.CL)",
-    "url": "https://arxiv.org/abs/2612.11774",
-    "publishedAt": "2026-12-09T05:00:00.000Z",
-    "topic": "LLM",
-    "summary": "When digitizing historical sources with Large Language Models, researchers usually let the model process a page in one request. But does performance improve if the model checks its output against the page? I introduce Ma"
-  },
-  {
-    "id": "arxiv-cs-cl-interpretable-specifications-for-sequential-refinement-of-ll",
-    "headline": "Interpretable Specifications for Sequential Refinement of LLM Output",
-    "source": "arXiv (cs.CL)",
-    "url": "https://arxiv.org/abs/2612.11784",
-    "publishedAt": "2026-12-09T05:00:00.000Z",
-    "topic": "LLM",
-    "summary": "Cross-lingual deployment of large language models requires adapting task instructions across languages, potentially inducing instruction interpretation drift: the loss of constraints, required elements, and prohibitions "
-  },
-  {
-    "id": "arxiv-cs-cl-flashmem-bridging-agent-memory-and-efficient-llm-inference",
-    "headline": "FlashMEM: Bridging Agent Memory and Efficient LLM Inference",
-    "source": "arXiv (cs.CL)",
-    "url": "https://arxiv.org/abs/2612.11982",
-    "publishedAt": "2026-12-09T05:00:00.000Z",
-    "topic": "LLM",
-    "summary": "LLM agents increasingly face long-horizon tasks requiring sustained reasoning over extended interaction histories. What agents need to remember depends on what they will be asked, yet memory must be constructed well in a"
-  },
-  {
-    "id": "arxiv-cs-cl-bridge-a-bias-register-integrated-dataset-for-generalized-ev",
-    "headline": "BRIDGE: A Bias Register-Integrated Dataset for Generalized Evaluation of LLM Bias Detection",
-    "source": "arXiv (cs.CL)",
-    "url": "https://arxiv.org/abs/2612.12091",
-    "publishedAt": "2026-12-09T05:00:00.000Z",
-    "topic": "LLM",
-    "summary": "Large Language Models (LLMs) are increasingly being used to identify discriminatory or harmful language in institutional settings, where text is often formal, legalistic, and policy-oriented. However, existing bias evalu"
-  },
-  {
-    "id": "arxiv-cs-cl-llm-capability-is-not-a-scalar-measuring-the-shape-of-reason",
-    "headline": "LLM Capability Is Not a Scalar: Measuring the Shape of Reasoning-Model Behavior with Path Consistency and Sampling Fingerprints",
-    "source": "arXiv (cs.CL)",
-    "url": "https://arxiv.org/abs/2612.12138",
-    "publishedAt": "2026-12-09T05:00:00.000Z",
-    "topic": "LLM",
-    "summary": "Reasoning models are compared almost entirely by a single accuracy number, typically Pass@1 on a benchmark. But this number is a lossy projection: it collapses how a model produces an answer down to whether its first att"
-  },
-  {
-    "id": "arxiv-cs-ir-not-every-workflow-helps-discover-verify-and-assemble-workfl",
-    "headline": "Not Every Workflow Helps: Discover, Verify, and Assemble Workflows for Agentic RAG",
-    "source": "arXiv (cs.IR)",
-    "url": "https://arxiv.org/abs/2612.11788",
-    "publishedAt": "2026-12-09T05:00:00.000Z",
-    "topic": "RAG",
-    "summary": "Agentic retrieval-augmented generation (RAG) uses workflows to retrieve and process evidence. However, training RAG policies is computationally expensive, while handcrafting workflows requires repeated case review and va"
-  },
-  {
-    "id": "arxiv-cs-ir-biolab-at-trec-2026-rag-track-evidence-preparation-and-gener",
-    "headline": "Biolab at TREC 2026 RAG Track: Evidence Preparation and Generator Choice After Retrieval",
-    "source": "arXiv (cs.IR)",
-    "url": "https://arxiv.org/abs/2612.12984",
-    "publishedAt": "2026-12-09T05:00:00.000Z",
-    "topic": "RAG",
-    "summary": "TREC RAG 2026 asks for long-form answers to persona-rich narratives over whole web documents. Many pipelines prepare the retrieved evidence before generation, for example by extracting claims, but whether such preparatio"
-  },
-  {
-    "id": "arxiv-cs-ir-noesis-enterprise-knowledge-retrieval-without-confabulation-",
-    "headline": "Noesis: Enterprise Knowledge Retrieval Without Confabulation -- Conversations, Cross-Domain Synthesis, and Numerical Reasoning at Any Model Scale",
-    "source": "arXiv (cs.IR)",
-    "url": "https://arxiv.org/abs/2612.13449",
-    "publishedAt": "2026-12-09T05:00:00.000Z",
-    "topic": "RAG",
-    "summary": "We evaluate Noesis, a production deterministic-first retrieval system, on the four regimes where enterprise RAG actually runs: multi-turn conversations, cross-domain synthesis across separately maintained knowledge bases"
-  },
-  {
-    "id": "arxiv-cs-ir-learning-distance-between-mathematical-expressions",
-    "headline": "Learning Distance between Mathematical Expressions",
-    "source": "arXiv (cs.IR)",
-    "url": "https://arxiv.org/abs/2612.12785",
-    "publishedAt": "2026-12-09T05:00:00.000Z",
-    "topic": "RAG",
-    "summary": "For a given query in LaTeX format, retrieval of similar Mathematical Expressions (MEs) involves two steps. In the first step, distances between MEs are computed while the distances are sorted and top 'k' similar expressi"
-  },
-  {
-    "id": "arxiv-cs-ir-when-early-offline-evaluation-rejects-better-conversion-mode",
-    "headline": "When Early Offline Evaluation Rejects Better Conversion Models",
-    "source": "arXiv (cs.IR)",
-    "url": "https://arxiv.org/abs/2612.13650",
-    "publishedAt": "2026-12-09T05:00:00.000Z",
-    "topic": "RAG",
-    "summary": "Conversion-rate models are often compared offline on recent clicks whose conversions are still arriving. Such comparisons favor the model with lower average logits on the pending conversions. On Criteo data with 30-day l"
-  },
-  {
-    "id": "arxiv-cs-ir-token-level-credit-assignment-optimization-for-generative-do",
-    "headline": "Token-Level Credit Assignment Optimization for Generative Document Retrieval",
-    "source": "arXiv (cs.IR)",
-    "url": "https://arxiv.org/abs/2608.12049",
-    "publishedAt": "2026-12-09T05:00:00.000Z",
-    "topic": "RAG",
-    "summary": "Generative retrieval models perform document retrieval by autoregressively generating document identifiers (DocIDs). This process naturally forms a sequential decision problem, i.e., the model makes a sequence of token-l"
-  },
-  {
-    "id": "arxiv-cs-ir-matryoshka-hash-representations-for-model-aware-compact-sema",
-    "headline": "Matryoshka Hash Representations for Model-Aware Compact Semantic Retrieval",
-    "source": "arXiv (cs.IR)",
-    "url": "https://arxiv.org/abs/2609.07276",
-    "publishedAt": "2026-12-09T05:00:00.000Z",
-    "topic": "RAG",
-    "summary": "Dense retrieval for retrieval-augmented generation (RAG) faces a memory bottleneck from storing full-precision document vectors at scale. Standard quantizers such as product quantization (PQ) minimize reconstruction erro"
-  },
-  {
-    "id": "arxiv-cs-ir-intentgr-enhancing-intent-for-end-to-end-personalized-genera",
-    "headline": "IntentGR: Enhancing Intent for End-to-End Personalized Generative Retrieval in Search",
-    "source": "arXiv (cs.IR)",
-    "url": "https://arxiv.org/abs/2611.22788",
-    "publishedAt": "2026-12-09T05:00:00.000Z",
-    "topic": "RAG",
-    "summary": "Personalized generative retrieval in search should jointly satisfy the user's immediate search intent and long-term preference. Recent end-to-end approaches, primarily explored in recommendation, unify item tokenization "
   },
   {
     "id": "hugging-face-blog-specter3-embeddings-for-scientific-search-and-patent-retriev",
@@ -231,15 +113,6 @@
     "publishedAt": "2026-12-02T00:00:00.000Z",
     "topic": "RAG",
     "summary": "How to keep search quality while migrating a collection from one embedding model to another in-place, by using reference z-score fusion to merge results from both models."
-  },
-  {
-    "id": "simon-willison-s-blog-ty-1-0",
-    "headline": "ty 1.0",
-    "source": "Simon Willison's Blog",
-    "url": "https://simonwillison.net/2026/Dec/1/ty/",
-    "publishedAt": "2026-12-01T21:53:09.000Z",
-    "topic": "RAG",
-    "summary": "ty 1.0 Astral's fast type checker for Python has hit 1.0, and they now \"recommend it for production use\". ty is now the default and most widely-deployed type checker at OpenAI, providing coverage for many millions of lin"
   },
   {
     "id": "hacker-news-routing-support-agent-llm-calls-cut-inference-costs-by-45-at",
@@ -485,15 +358,6 @@
     "summary": "As query traffic grows, so does the compute bill for embedding it. On a low-power device, a large model may not fit in memory. A smaller query model could reduce that cost, but switching usually means re-embedding the co"
   },
   {
-    "id": "qdrant-blog-how-lucy-built-a-source-of-truth-retrieval-layer-for-2-8m-se",
-    "headline": "How Lucy Built a Source-of-Truth Retrieval Layer for 2.8M+ SEC and DART Filings with Qdrant",
-    "source": "Qdrant Blog",
-    "url": "https://qdrant.tech/blog/case-study-lucy/",
-    "publishedAt": "2026-09-21T00:00:00.000Z",
-    "topic": "RAG",
-    "summary": "Lucy builds data infrastructure for financial AI. The company turns large-scale regulatory filings from the U.S. Securities and Exchange Commission (SEC) EDGAR system and Korea&rsquo;s DART disclosure system into structu"
-  },
-  {
     "id": "openai-rapidly-scaling-online-storage-to-serve-over-1-billion-chatg",
     "headline": "Rapidly scaling online storage to serve over 1 billion ChatGPT users",
     "source": "OpenAI",
@@ -519,14 +383,6 @@
     "url": "https://github.com/arnsri33/embedflow",
     "publishedAt": "2026-09-08T02:35:36.000Z",
     "topic": "AI"
-  },
-  {
-    "id": "hacker-news-cutting-llm-inference-costs-by-36-with-prompt-caching",
-    "headline": "Cutting LLM inference costs by 36% with prompt caching",
-    "source": "Hacker News",
-    "url": "https://www.neradot.com/post/cutting-inference-cost-36-percent-with-prompt-caching",
-    "publishedAt": "2026-09-02T06:46:47.000Z",
-    "topic": "Cost"
   },
   {
     "id": "hugging-face-blog-benchmirt-what-are-llm-benchmarks-actually-measuring",
