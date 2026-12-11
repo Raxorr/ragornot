@@ -1,5 +1,77 @@
 [
   {
+    "id": "arxiv-cs-cl-right-answer-wrong-register-evaluating-frontier-llms-on-code",
+    "headline": "Right Answer, Wrong Register: Evaluating Frontier LLMs on Code-Switched Moroccan Darija",
+    "source": "arXiv (cs.CL)",
+    "url": "https://arxiv.org/abs/2612.15506",
+    "publishedAt": "2026-12-11T05:00:00.000Z",
+    "topic": "LLM",
+    "summary": "Published benchmarks for Moroccan Arabic (Darija) evaluate large language models (LLMs) on clean, single-register input: a prompt written wholly in Darija, wholly in Modern Standard Arabic (MSA), or wholly in Latin-scrip"
+  },
+  {
+    "id": "arxiv-cs-cl-chronorag-g-slot-grounded-temporal-evidence-resolution-with-",
+    "headline": "ChronoRAG-G: Slot-Grounded Temporal Evidence Resolution With Ordered Obligations Over a Graph-Structured Context Corpus",
+    "source": "arXiv (cs.CL)",
+    "url": "https://arxiv.org/abs/2612.15511",
+    "publishedAt": "2026-12-11T05:00:00.000Z",
+    "topic": "RAG",
+    "summary": "Temporal questions fail when retrieval loses one entity, metric, or period even though the corpus contains every required fact. Pooled queries favor dominant passages, while early conflict resolution can collapse revisio"
+  },
+  {
+    "id": "arxiv-cs-cl-building-concordant-contamination-resistant-synthetic-replac",
+    "headline": "Building concordant, contamination-resistant synthetic replacements for private clinical LLM benchmarks",
+    "source": "arXiv (cs.CL)",
+    "url": "https://arxiv.org/abs/2612.15517",
+    "publishedAt": "2026-12-11T05:00:00.000Z",
+    "topic": "LLM",
+    "summary": "Many of the most useful benchmarks for evaluating large language models on clinical tasks are private, because they are built from protected health information (PHI). Privacy blocks reproduction and independent validatio"
+  },
+  {
+    "id": "arxiv-cs-cl-algorithmic-accuracy-or-popular-parroting-large-language-mod",
+    "headline": "Algorithmic Accuracy or Popular Parroting? Large Language Models and Crowd Bias in the FIFA World Cup 2026",
+    "source": "arXiv (cs.CL)",
+    "url": "https://arxiv.org/abs/2612.15518",
+    "publishedAt": "2026-12-11T05:00:00.000Z",
+    "topic": "LLM",
+    "summary": "With the FIFA World Cup 2026 now concluded, global focus has shifted from pre-tournament excitement to evaluating the predictive tools that attempted to forecast the tournament. This work investigates whether different L"
+  },
+  {
+    "id": "arxiv-cs-cl-swiftmem-towards-lightweight-and-efficient-memory-for-llm-ag",
+    "headline": "SwiftMem: Towards Lightweight and Efficient Memory for LLM Agents",
+    "source": "arXiv (cs.CL)",
+    "url": "https://arxiv.org/abs/2612.15525",
+    "publishedAt": "2026-12-11T05:00:00.000Z",
+    "topic": "RAG",
+    "summary": "Tool-based memory systems enable agents to autonomously manage long-term memories, but may introduce substantial token overhead through unnecessary retrieval and excessive memory returns. We propose SwiftMem, a lightweig"
+  },
+  {
+    "id": "arxiv-cs-cl-faithfulness-under-pressure-evaluating-hallucination-detecto",
+    "headline": "Faithfulness Under Pressure: Evaluating Hallucination Detectors for Financial RAG",
+    "source": "arXiv (cs.CL)",
+    "url": "https://arxiv.org/abs/2612.15528",
+    "publishedAt": "2026-12-11T05:00:00.000Z",
+    "topic": "RAG",
+    "summary": "Retrieval-augmented generation (RAG) is increasingly used in financial applications where generated answers must be grounded in specific documents, filings, or disclosures. Yet even with relevant context, answers may con"
+  },
+  {
+    "id": "arxiv-cs-cl-the-occupancy-curve-why-note-placement-accuracy-depends-on-h",
+    "headline": "The Occupancy Curve: Why Note-Placement Accuracy Depends on How Full the Folder Already Is",
+    "source": "arXiv (cs.CL)",
+    "url": "https://arxiv.org/abs/2612.15573",
+    "publishedAt": "2026-12-11T05:00:00.000Z",
+    "topic": "RAG",
+    "summary": "When an agent writes a note, something has to decide which folder it goes in. Recent work scores that decision with a single accuracy number. We show that number is an average over two very different situations: filing i"
+  },
+  {
+    "id": "arxiv-cs-cl-the-quality-efficiency-frontier-in-authorship-verification-w",
+    "headline": "The Quality-Efficiency Frontier in Authorship Verification: When Are LLMs Worth the Cost?",
+    "source": "arXiv (cs.CL)",
+    "url": "https://arxiv.org/abs/2612.15575",
+    "publishedAt": "2026-12-11T05:00:00.000Z",
+    "topic": "Cost",
+    "summary": "Authorship verification (AV) plays a central role in trust and safety applications, where high-stakes decisions and large volumes of text demand both accuracy and efficiency. Yet AV research has focused primarily on pred"
+  },
+  {
     "id": "qdrant-blog-astra-beat-embeddings-which-ones",
     "headline": "Astra Beat Embeddings. Which Ones?",
     "source": "Qdrant Blog",
