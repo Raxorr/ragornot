@@ -45,15 +45,6 @@
     "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits."
   },
   {
-    "id": "simon-willison-s-blog-the-llm-cli-tool-with-reasoning-openai-endpoints-and-integra",
-    "headline": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
-    "source": "Simon Willison's Blog",
-    "url": "https://simonwillison.net/2026/Dec/7/llm/",
-    "publishedAt": "2026-12-07T23:57:32.000Z",
-    "topic": "LLM",
-    "summary": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7) I've expanded the scope of my advent calendar series to include other projects in the wider Datasette ecosystem, "
-  },
-  {
     "id": "weaviate-blog-migrating-embedding-models-in-place",
     "headline": "Migrating embedding models in-place",
     "source": "Weaviate Blog",
