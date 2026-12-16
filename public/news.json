@@ -1,5 +1,13 @@
 [
   {
+    "id": "hugging-face-blog-nvidia-kumo-labs-tabular-language-prediction-model-brings-ta",
+    "headline": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+    "source": "Hugging Face Blog",
+    "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+    "publishedAt": "2026-12-15T18:00:53.000Z",
+    "topic": "LLM"
+  },
+  {
     "id": "ahead-of-ai-how-us-and-chinese-llms-build-on-each-other",
     "headline": "How US and Chinese LLMs Build on Each Other",
     "source": "Ahead of AI",
@@ -46,24 +54,6 @@
     "summary": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7) I've expanded the scope of my advent calendar series to include other projects in the wider Datasette ecosystem, "
   },
   {
-    "id": "simon-willison-s-blog-datasette-llm-0-3a0",
-    "headline": "datasette-llm 0.3a0",
-    "source": "Simon Willison's Blog",
-    "url": "https://simonwillison.net/2026/Dec/7/datasette-llm-2/",
-    "publishedAt": "2026-12-07T07:03:41.000Z",
-    "topic": "LLM",
-    "summary": "Release: datasette-llm 0.3a0 Users with the new manage-llm-models permission can choose the default model for each purpose, and which models are allowed or blocked, at /-/llm . Settings in datasette.yaml take priority. C"
-  },
-  {
-    "id": "simon-willison-s-blog-llm-ui-smells-how-to-avoid-them",
-    "headline": "LLM UI Smells & How to Avoid Them",
-    "source": "Simon Willison's Blog",
-    "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
-    "publishedAt": "2026-12-07T05:33:18.000Z",
-    "topic": "LLM",
-    "summary": "LLM UI Smells &amp; How to Avoid Them Everyone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", etc . The more you lean into tools like Claude to help with UI desi"
-  },
-  {
     "id": "weaviate-blog-migrating-embedding-models-in-place",
     "headline": "Migrating embedding models in-place",
     "source": "Weaviate Blog",
@@ -88,16 +78,6 @@
     "publishedAt": "2026-11-20T00:00:00.000Z",
     "topic": "RAG",
     "summary": "Hebbia tested GPT-6 Astra for financial research. Its prerelease evaluations found gains in source coverage, citation relevance, and presentation quality."
-  },
-  {
-    "id": "google-ai-blog-introducing-tool-retrieval-in-the-gemini-api",
-    "headline": "Introducing Tool Retrieval in the Gemini API",
-    "source": "Google AI Blog",
-    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
-    "publishedAt": "2026-11-19T18:00:00.000Z",
-    "topic": "RAG",
-    "summary": "Give your agents access to hundreds of tools while using fewer tokens with Tool Retrieval, now in preview in the Gemini API.",
-    "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Tool_retrieval_hero.max-600x600.format-webp.webp"
   },
   {
     "id": "qdrant-blog-does-a-code-tuned-embedding-model-pay-off-papr-embed-code-1-",
@@ -392,14 +372,6 @@
     "topic": "LLM",
     "summary": "A 48-minute video walkthrough of token sampling, watermark detection, and removal",
     "imageUrl": "https://substack-post-media.s3.amazonaws.com/public/images/fb73bfb5-0291-4e5e-b425-6c3be054276e_1914x1076.png"
-  },
-  {
-    "id": "hugging-face-blog-multi-vector-late-interaction-embedding-models-with-sentence",
-    "headline": "Multi-Vector (Late Interaction) Embedding Models with Sentence Transformers",
-    "source": "Hugging Face Blog",
-    "url": "https://huggingface.co/blog/multi-vector-encoder",
-    "publishedAt": "2026-08-18T00:00:00.000Z",
-    "topic": "RAG"
   },
   {
     "id": "ahead-of-ai-building-an-ai-text-detector-from-scratch",
