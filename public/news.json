@@ -1,11 +1,101 @@
 [
   {
+    "id": "hugging-face-blog-adding-segmentation-and-text-free-pointing-to-vllm-for-molmo",
+    "headline": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+    "source": "Hugging Face Blog",
+    "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+    "publishedAt": "2026-12-17T19:24:18.000Z",
+    "topic": "LLM"
+  },
+  {
+    "id": "google-ai-blog-introducing-embeddinggemma-for-biomedicine",
+    "headline": "Introducing EmbeddingGemma for Biomedicine",
+    "source": "Google AI Blog",
+    "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+    "publishedAt": "2026-12-17T17:00:00.000Z",
+    "topic": "AI",
+    "summary": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.",
+    "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/FINAL__2_-__A__BLOG-IMG__Embedd.max-600x600.format-webp.webp"
+  },
+  {
     "id": "hacker-news-show-hn-parfumtracker-track-fragrance-prices-across-the-us-a",
     "headline": "Show HN: ParfumTracker – Track fragrance prices across the US and pay less",
     "source": "Hacker News",
     "url": "https://parfumtracker.app/en",
     "publishedAt": "2026-12-17T11:56:19.000Z",
     "topic": "RAG"
+  },
+  {
+    "id": "arxiv-cs-cl-trident-post-selection-evidence-accountability-for-token-eff",
+    "headline": "TRIDENT: Post-Selection Evidence Accountability for Token-Efficient RAG",
+    "source": "arXiv (cs.CL)",
+    "url": "https://arxiv.org/abs/2612.25259",
+    "publishedAt": "2026-12-17T05:00:00.000Z",
+    "topic": "RAG",
+    "summary": "RAG systems often verify citations only after retrieval and shortlisting have selected which passages will be tested. A verifier calibrated on random passage--claim pairs is therefore applied to a different population: s"
+  },
+  {
+    "id": "arxiv-cs-cl-temporal-accuracy-changes-and-prompt-sensitivity-in-zero-sho",
+    "headline": "Temporal Accuracy Changes and Prompt Sensitivity in Zero-Shot LLM Classifiers",
+    "source": "arXiv (cs.CL)",
+    "url": "https://arxiv.org/abs/2612.25438",
+    "publishedAt": "2026-12-17T05:00:00.000Z",
+    "topic": "LLM",
+    "summary": "A later-to-earlier accuracy ratio, termed the Drift Responsiveness Score (DRS) in this study, describes relative performance change, but does not distinguish changing class proportions from changing performance within cl"
+  },
+  {
+    "id": "arxiv-cs-cl-when-agreement-breaks-how-llms-handle-competing-nouns-in-cen",
+    "headline": "When Agreement Breaks: How LLMs Handle Competing Nouns in Center Embedding",
+    "source": "arXiv (cs.CL)",
+    "url": "https://arxiv.org/abs/2612.25450",
+    "publishedAt": "2026-12-17T05:00:00.000Z",
+    "topic": "LLM",
+    "summary": "Does agreement at an embedded verb location depend on the number of a noun that precedes the noun it is supposed to match? And can we expect more grammatical accuracy as models scale? We created a benchmark (CE-Agree) co"
+  },
+  {
+    "id": "arxiv-cs-cl-baleqa-a-benchmark-for-bangla-legal-question-answering",
+    "headline": "BaLeQA: A Benchmark for Bangla Legal Question Answering",
+    "source": "arXiv (cs.CL)",
+    "url": "https://arxiv.org/abs/2612.25477",
+    "publishedAt": "2026-12-17T05:00:00.000Z",
+    "topic": "LLM",
+    "summary": "Large language models (LLMs) have demonstrated promising capabilities in legal knowledge and reasoning, yet their performance remains underexplored in low-resource languages and jurisdiction-specific legal systems like B"
+  },
+  {
+    "id": "arxiv-cs-cl-yachachiq-yachakuq-teacher-student-transfer-and-candidate-re",
+    "headline": "Yachachiq-Yachakuq: Teacher-Student Transfer and Candidate Reranking for Puno Quechua ASR",
+    "source": "arXiv (cs.CL)",
+    "url": "https://arxiv.org/abs/2612.25566",
+    "publishedAt": "2026-12-17T05:00:00.000Z",
+    "topic": "LLM",
+    "summary": "We describe the Chana (PUCP) submissions to the Puno Quechua ASR shared task at SIMBig 2026. A LoRA-adapted 7B LLM-ASR teacher (yachachiq), trained on gold transcripts, labels extra audio and distils token-level knowledg"
+  },
+  {
+    "id": "arxiv-cs-cl-pinpatch-self-evolving-agent-procedures-that-learn-from-fail",
+    "headline": "PinPatch: Self-Evolving Agent Procedures that Learn from Failure without Self-Diagnosis",
+    "source": "arXiv (cs.CL)",
+    "url": "https://arxiv.org/abs/2612.25716",
+    "publishedAt": "2026-12-17T05:00:00.000Z",
+    "topic": "LLM",
+    "summary": "Agents built on small open LLMs fail on long-horizon interactive tasks, and self-evolving agents try to learn from these failures by verbalized self-diagnosis, which small models do poorly. We present PinPatch, in which "
+  },
+  {
+    "id": "arxiv-cs-cl-from-general-benchmarks-to-domain-specific-retrieval-evaluat",
+    "headline": "From general benchmarks to domain-specific retrieval: evaluating Bilge-embedding-1B and competing models on Turkish financial legislation",
+    "source": "arXiv (cs.CL)",
+    "url": "https://arxiv.org/abs/2612.25729",
+    "publishedAt": "2026-12-17T05:00:00.000Z",
+    "topic": "RAG",
+    "summary": "We introduce TR-FinReg, a retrieval benchmark for Turkish financial legislation. TR-FinReg contains 1305 generated questions and 5795 articles from 173 legal instruments. We compare ten embedding models and BM25 to test "
+  },
+  {
+    "id": "arxiv-cs-cl-can-weight-space-programming-replace-grpo-for-llm-post-train",
+    "headline": "Can Weight-Space Programming Replace GRPO for LLM Post-Training?",
+    "source": "arXiv (cs.CL)",
+    "url": "https://arxiv.org/abs/2612.25872",
+    "publishedAt": "2026-12-17T05:00:00.000Z",
+    "topic": "LLM",
+    "summary": "Weight-space programming (WSP) has recently gained rapid traction for enabling frontier LLM agents to directly edit models' weights without gradients, raising the question of whether it can replace reinforcement learning"
   },
   {
     "id": "simon-willison-s-blog-xkcd-3338-internet-friends",
@@ -354,14 +444,6 @@
     "url": "https://huggingface.co/blog/train-multi-vector-encoder",
     "publishedAt": "2026-08-26T00:00:00.000Z",
     "topic": "RAG"
-  },
-  {
-    "id": "hugging-face-blog-granite-4-2-llms-how-they-re-built",
-    "headline": "Granite 4.2 LLMs: How They're Built",
-    "source": "Hugging Face Blog",
-    "url": "https://huggingface.co/blog/ibm-granite/granite-4-2",
-    "publishedAt": "2026-08-25T15:14:14.000Z",
-    "topic": "LLM"
   },
   {
     "id": "ahead-of-ai-how-claude-watermarks-ai-generated-text",
