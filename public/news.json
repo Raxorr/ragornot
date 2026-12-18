@@ -1,5 +1,13 @@
 [
   {
+    "id": "hacker-news-snarklens-proving-white-box-monitoring-and-steering-for-untr",
+    "headline": "SNARKLens: Proving White-Box Monitoring and Steering for Untrusted LLM Inference",
+    "source": "Hacker News",
+    "url": "https://lab.connorjdavis.com/posts/snarklens/",
+    "publishedAt": "2026-12-18T19:10:32.000Z",
+    "topic": "LLM"
+  },
+  {
     "id": "simon-willison-s-blog-llm-openai-via-codex-0-1a1",
     "headline": "llm-openai-via-codex 0.1a1",
     "source": "Simon Willison's Blog",
@@ -403,14 +411,6 @@
     "topic": "LLM",
     "summary": "A Look at Recurrent Depth, Hidden Chains of Thought, and Recent Research on Looping Transformer Blocks",
     "imageUrl": "https://substack-post-media.s3.amazonaws.com/public/images/3d2ac2ec-ab80-43a8-aa93-a33a846dda43_1564x874.png"
-  },
-  {
-    "id": "hacker-news-show-hn-zero-downtime-embedding-model-upgrades",
-    "headline": "Show HN: Zero downtime embedding model upgrades",
-    "source": "Hacker News",
-    "url": "https://github.com/arnsri33/embedflow",
-    "publishedAt": "2026-09-08T02:35:36.000Z",
-    "topic": "AI"
   },
   {
     "id": "hugging-face-blog-benchmirt-what-are-llm-benchmarks-actually-measuring",
