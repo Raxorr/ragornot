@@ -1,5 +1,23 @@
 [
   {
+    "id": "ahead-of-ai-looped-transformers-qwen4-on-the-dgx-spark-and-the-open-weig",
+    "headline": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
+    "source": "Ahead of AI",
+    "url": "https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4",
+    "publishedAt": "2026-12-19T12:51:30.000Z",
+    "topic": "LLM",
+    "summary": "December 2026 LLM Research Roundup",
+    "imageUrl": "https://substack-post-media.s3.amazonaws.com/public/images/1050617f-6dc3-46d0-8dec-0d3981fd9605_2912x1632.png"
+  },
+  {
+    "id": "hacker-news-finding-communities-in-a-token-graph-speeds-up-long-context-",
+    "headline": "Finding communities in a token graph speeds up long-context LLM inference",
+    "source": "Hacker News",
+    "url": "https://www.amazon.science/blog/finding-communities-in-a-token-graph-speeds-up-long-context-llm-inference",
+    "publishedAt": "2026-12-19T12:46:26.000Z",
+    "topic": "LLM"
+  },
+  {
     "id": "hacker-news-show-hn-bare-metal-ring-0-rust-llm-engine-on-nvidia-or-b70-n",
     "headline": "Show HN: Bare-metal Ring-0 Rust LLM engine on Nvidia or B70 (no Linux, no CUDA)",
     "source": "Hacker News",
@@ -287,14 +305,6 @@
     "topic": "LLM"
   },
   {
-    "id": "hacker-news-agentic-retrieval-augmented-generation-a-survey-on-agentic-r",
-    "headline": "Agentic Retrieval-Augmented Generation: A Survey on Agentic RAG",
-    "source": "Hacker News",
-    "url": "https://arxiv.org/abs/2501.09136",
-    "publishedAt": "2026-10-13T14:31:07.000Z",
-    "topic": "RAG"
-  },
-  {
     "id": "deepmind-blog-embeddinggemma-2-an-open-lightweight-multimodal-embedding-mo",
     "headline": "EmbeddingGemma 2: an open, lightweight multimodal embedding model",
     "source": "DeepMind Blog",
@@ -428,16 +438,6 @@
     "publishedAt": "2026-07-22T12:00:00.000Z",
     "topic": "Environment",
     "summary": "OpenAI outlines its commitment to advancing American science working with the U.S. Department of Energy and national labs to use frontier AI to accelerate discovery."
-  },
-  {
-    "id": "ahead-of-ai-controlling-reasoning-effort-in-llms",
-    "headline": "Controlling Reasoning Effort in LLMs",
-    "source": "Ahead of AI",
-    "url": "https://magazine.sebastianraschka.com/p/controlling-reasoning-effort-in-llms",
-    "publishedAt": "2026-07-18T11:16:09.000Z",
-    "topic": "LLM",
-    "summary": "How LLMs Learn Low-, Medium-, and High-Effort Reasoning Modes",
-    "imageUrl": "https://substack-post-media.s3.amazonaws.com/public/images/286a0beb-32b2-41fc-8bcf-6bae189b53f2_1488x840.png"
   },
   {
     "id": "deepmind-blog-strengthening-singapore-s-ai-future-a-new-national-partnersh",
