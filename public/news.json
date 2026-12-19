@@ -89,6 +89,15 @@
     "summary": "Language-model coders that score research documentation are often validated against a few human labels. We ask whether agreement between two coders is matched by agreement with expert assessments. Two coders from differe"
   },
   {
+    "id": "openai-how-a-small-wealth-firm-puts-chatgpt-codex-and-dots-to-work",
+    "headline": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+    "source": "OpenAI",
+    "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+    "publishedAt": "2026-12-18T00:00:00.000Z",
+    "topic": "RAG",
+    "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems."
+  },
+  {
     "id": "hugging-face-blog-adding-segmentation-and-text-free-pointing-to-vllm-for-molmo",
     "headline": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
     "source": "Hugging Face Blog",
@@ -501,15 +510,6 @@
     "topic": "LLM",
     "summary": "How LLMs Learn Low-, Medium-, and High-Effort Reasoning Modes",
     "imageUrl": "https://substack-post-media.s3.amazonaws.com/public/images/286a0beb-32b2-41fc-8bcf-6bae189b53f2_1488x840.png"
-  },
-  {
-    "id": "openai-openai-and-broadcom-unveil-llm-optimized-inference-chip",
-    "headline": "OpenAI and Broadcom unveil LLM-optimized inference chip",
-    "source": "OpenAI",
-    "url": "https://openai.com/index/openai-broadcom-jalapeno-inference-chip",
-    "publishedAt": "2026-06-24T06:00:00.000Z",
-    "topic": "LLM",
-    "summary": "OpenAI and Broadcom introduce Jalapeño, a custom AI chip built for LLM inference to improve performance, efficiency, and scale across AI systems."
   },
   {
     "id": "deepmind-blog-strengthening-singapore-s-ai-future-a-new-national-partnersh",
