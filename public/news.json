@@ -1,5 +1,77 @@
 [
   {
+    "id": "arxiv-cs-cl-llms-judge-you-harshly-when-you-speak-figuratively",
+    "headline": "LLMs Judge You Harshly When You Speak Figuratively",
+    "source": "arXiv (cs.CL)",
+    "url": "https://arxiv.org/abs/2612.29571",
+    "publishedAt": "2026-12-21T05:00:00.000Z",
+    "topic": "LLM",
+    "summary": "LLMs are increasingly used to judge people and their work, from moral advice to scientific paper review. We show that these judgments become harsher when the question is phrased figuratively. Given a moral scenario, we r"
+  },
+  {
+    "id": "arxiv-cs-cl-rethinking-item-response-theory-for-llm-evaluation-with-item",
+    "headline": "Rethinking Item Response Theory for LLM Evaluation with Item-Marginalized Maximum Likelihood",
+    "source": "arXiv (cs.CL)",
+    "url": "https://arxiv.org/abs/2612.29610",
+    "publishedAt": "2026-12-21T05:00:00.000Z",
+    "topic": "Cost",
+    "summary": "Item Response Theory (IRT) is increasingly used to rank language models, analyze benchmarks, and reduce evaluation cost. Yet conventional IRT estimation was developed for a response matrix geometry with many examinees an"
+  },
+  {
+    "id": "arxiv-cs-cl-zero-llm-cross-lingual-graph-constrained-mcp-dispatch-non-bi",
+    "headline": "Zero-LLM Cross-Lingual Graph-Constrained MCP Dispatch: Non-Bijective Statutory Chaining, Split-Conformal Abstention, and the Linear-Readout Expressivity Dichotomy",
+    "source": "arXiv (cs.CL)",
+    "url": "https://arxiv.org/abs/2612.29724",
+    "publishedAt": "2026-12-21T05:00:00.000Z",
+    "topic": "LLM",
+    "summary": "Routing queries across 22 Scheduled Languages to typed Model Context Protocol (MCP) tools exposes three failure modes: small language models incur cross-script schema drift and multi-second latency; flat vector indexes i"
+  },
+  {
+    "id": "arxiv-cs-cl-physics-checks-expose-but-forced-repair-fabricates-auditing-",
+    "headline": "Physics Checks Expose, but Forced Repair Fabricates: Auditing LLM Extraction of Perovskite Solar Cell Data with a Deterministic Provenance Gate",
+    "source": "arXiv (cs.CL)",
+    "url": "https://arxiv.org/abs/2612.29853",
+    "publishedAt": "2026-12-21T05:00:00.000Z",
+    "topic": "LLM",
+    "summary": "Large language models (LLMs) are increasingly used to build materials databases from the literature, often testing extracted records against physical rules and asking the model to repair failures. We tested this safeguar"
+  },
+  {
+    "id": "arxiv-cs-cl-thinking-fast-when-you-have-no-time-training-reasoning-llms-",
+    "headline": "Thinking Fast When You Have No Time: Training Reasoning LLMs Under Time Constraints",
+    "source": "arXiv (cs.CL)",
+    "url": "https://arxiv.org/abs/2612.29871",
+    "publishedAt": "2026-12-21T05:00:00.000Z",
+    "topic": "Cost",
+    "summary": "Reasoning language models achieve strong accuracy by generating long chain-of-thought (CoT) traces, but these traces dominate inference cost. Prior work reduces this cost using explicit mechanisms such as length penaltie"
+  },
+  {
+    "id": "arxiv-cs-cl-knit-recovering-the-passage-that-top-k-truncation-cuts",
+    "headline": "KNIT: Recovering the Passage That Top-k Truncation Cuts",
+    "source": "arXiv (cs.CL)",
+    "url": "https://arxiv.org/abs/2612.30020",
+    "publishedAt": "2026-12-21T05:00:00.000Z",
+    "topic": "RAG",
+    "summary": "Retrieval-augmented generation (RAG) passes the top k passages of a retrieval pipeline to the LLM that answers. For a multi-hop question, the evidence is complete only when the top k holds every passage of the question's"
+  },
+  {
+    "id": "arxiv-cs-cl-how-well-can-llms-translate-emergency-warnings-an-evaluation",
+    "headline": "How Well Can LLMs Translate Emergency Warnings? An Evaluation of Translation Quality Using Human Error Annotations",
+    "source": "arXiv (cs.CL)",
+    "url": "https://arxiv.org/abs/2612.30044",
+    "publishedAt": "2026-12-21T05:00:00.000Z",
+    "topic": "LLM",
+    "summary": "LLMs' capabilities for emergency warning translation and their evaluation remain understudied. We annotate translations of CrisiText dataset samples using MQM, identify common error categories, and meta-evaluate LLM-base"
+  },
+  {
+    "id": "arxiv-cs-cl-delegated-authority-underuse-in-large-language-models",
+    "headline": "Delegated-Authority Underuse in Large Language Models",
+    "source": "arXiv (cs.CL)",
+    "url": "https://arxiv.org/abs/2612.30125",
+    "publishedAt": "2026-12-21T05:00:00.000Z",
+    "topic": "LLM",
+    "summary": "Suppose you ask a large language model (LLM) to revise a welcome email and give it the final say on the wording. The model gives you a draft and asks for your approval, handing the final decision back to you. We call thi"
+  },
+  {
     "id": "ahead-of-ai-looped-transformers-qwen4-on-the-dgx-spark-and-the-open-weig",
     "headline": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
     "source": "Ahead of AI",
