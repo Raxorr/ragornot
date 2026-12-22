@@ -1,5 +1,49 @@
 [
   {
+    "id": "hacker-news-show-hn-i-built-a-custom-inference-engine-for-deepseek-flash",
+    "headline": "Show HN: I built a custom inference engine for DeepSeek Flash 4.1 to beat vLLM",
+    "source": "Hacker News",
+    "url": "https://github.com/theogravity/white-whale",
+    "publishedAt": "2026-12-21T21:33:10.000Z",
+    "topic": "LLM"
+  },
+  {
+    "id": "aws-machine-learning-blog-calibrate-llm-judges-with-human-experts-using-dataset-genera",
+    "headline": "Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation",
+    "source": "AWS Machine Learning Blog",
+    "url": "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/",
+    "publishedAt": "2026-12-21T21:20:55.000Z",
+    "topic": "LLM",
+    "summary": "Align an LLM-as-a-judge evaluator with human expert ratings using dataset generation in Amazon Bedrock AgentCore. Build a calibration set from stored sessions, capture SME ground truth and scores, compare candidate judge"
+  },
+  {
+    "id": "simon-willison-s-blog-datasette-files-datasette-advent-day-21",
+    "headline": "Datasette Files (Datasette Advent Day 21)",
+    "source": "Simon Willison's Blog",
+    "url": "https://simonwillison.net/2026/Dec/21/datasette-files/",
+    "publishedAt": "2026-12-21T20:27:51.000Z",
+    "topic": "RAG",
+    "summary": "Datasette Files (Datasette Advent Day 21) datasette-files is a plugin that adds file storage and management to Datasette. File content is stored in a BLOB table, on the filesystem, or in object storage using plugins like"
+  },
+  {
+    "id": "aws-machine-learning-blog-cyber-security-llm-training-and-long-context-inference-at-tr",
+    "headline": "Cyber security LLM training and long-context inference at TrendAI",
+    "source": "AWS Machine Learning Blog",
+    "url": "https://aws.amazon.com/blogs/machine-learning/cyber-security-llm-training-and-long-context-inference-at-trendai/",
+    "publishedAt": "2026-12-21T18:57:41.000Z",
+    "topic": "LLM",
+    "summary": "Learn how TrendAI and the AWS Forward Deployed Engineering improved reasoning quality and long-context inference efficiency for a production cyber security LLM, cutting P95 latency in us-east-1 from 214 seconds to 25 sec"
+  },
+  {
+    "id": "aws-machine-learning-blog-open-source-local-ai-for-text-speech-and-llms-with-memory-on",
+    "headline": "Open source local AI for text, speech, and LLMs with memory on macOS",
+    "source": "AWS Machine Learning Blog",
+    "url": "https://aws.amazon.com/blogs/machine-learning/open-source-local-ai-for-text-speech-and-llms-with-memory-on-macos/",
+    "publishedAt": "2026-12-21T18:55:13.000Z",
+    "topic": "LLM",
+    "summary": "cross-app-local-ai is an open source native macOS app that brings text generation, speech-to-text, and text-to-speech to any application through a single hotkey. All three AI capabilities can run entirely on-device, with"
+  },
+  {
     "id": "arxiv-cs-cl-llms-judge-you-harshly-when-you-speak-figuratively",
     "headline": "LLMs Judge You Harshly When You Speak Figuratively",
     "source": "arXiv (cs.CL)",
@@ -422,14 +466,6 @@
     "topic": "LLM",
     "summary": "A Look at Recurrent Depth, Hidden Chains of Thought, and Recent Research on Looping Transformer Blocks",
     "imageUrl": "https://substack-post-media.s3.amazonaws.com/public/images/3d2ac2ec-ab80-43a8-aa93-a33a846dda43_1564x874.png"
-  },
-  {
-    "id": "hacker-news-show-hn-zero-downtime-embedding-model-upgrades",
-    "headline": "Show HN: Zero downtime embedding model upgrades",
-    "source": "Hacker News",
-    "url": "https://github.com/arnsri33/embedflow",
-    "publishedAt": "2026-09-08T02:35:36.000Z",
-    "topic": "AI"
   },
   {
     "id": "hugging-face-blog-benchmirt-what-are-llm-benchmarks-actually-measuring",
