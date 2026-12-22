@@ -1,5 +1,14 @@
 [
   {
+    "id": "aws-machine-learning-blog-how-sap-post-trained-amazon-nova-for-abap-and-proprietary-en",
+    "headline": "How SAP post-trained Amazon Nova for ABAP and proprietary enterprise code with Amazon Nova Forge",
+    "source": "AWS Machine Learning Blog",
+    "url": "https://aws.amazon.com/blogs/machine-learning/how-sap-post-trained-amazon-nova-for-abap-and-proprietary-enterprise-code-with-amazon-nova-forge/",
+    "publishedAt": "2026-12-22T19:42:53.000Z",
+    "topic": "LLM",
+    "summary": "Code LLMs do well on languages common in public data and poorly on those that aren't. This post covers a joint AWS and SAP engagement that post-trained Amazon Nova 2 Lite for ABAP and the SAP Ariba codebase using a two-s"
+  },
+  {
     "id": "arxiv-cs-ir-wire-enriching-knowledge-aware-recommenders-with-an-external",
     "headline": "WIRE: Enriching Knowledge-Aware Recommenders with an Externally Sourced LLM Channel",
     "source": "arXiv (cs.IR)",
@@ -88,6 +97,14 @@
     "publishedAt": "2026-12-21T22:53:28.000Z",
     "topic": "LLM",
     "summary": "Hi, I’m Sebastian Raschka."
+  },
+  {
+    "id": "hacker-news-show-hn-i-built-a-custom-inference-engine-for-deepseek-flash",
+    "headline": "Show HN: I built a custom inference engine for DeepSeek Flash 4.1 to beat vLLM",
+    "source": "Hacker News",
+    "url": "https://github.com/theogravity/white-whale",
+    "publishedAt": "2026-12-21T21:33:10.000Z",
+    "topic": "LLM"
   },
   {
     "id": "aws-machine-learning-blog-calibrate-llm-judges-with-human-experts-using-dataset-genera",
@@ -634,14 +651,6 @@
     "topic": "LLM",
     "summary": "A Look at Recurrent Depth, Hidden Chains of Thought, and Recent Research on Looping Transformer Blocks",
     "imageUrl": "https://substack-post-media.s3.amazonaws.com/public/images/3d2ac2ec-ab80-43a8-aa93-a33a846dda43_1564x874.png"
-  },
-  {
-    "id": "hacker-news-show-hn-zero-downtime-embedding-model-upgrades",
-    "headline": "Show HN: Zero downtime embedding model upgrades",
-    "source": "Hacker News",
-    "url": "https://github.com/arnsri33/embedflow",
-    "publishedAt": "2026-09-08T02:35:36.000Z",
-    "topic": "AI"
   },
   {
     "id": "hugging-face-blog-benchmirt-what-are-llm-benchmarks-actually-measuring",
