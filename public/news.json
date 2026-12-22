@@ -1,5 +1,23 @@
 [
   {
+    "id": "ahead-of-ai-is-it-still-worth-learning-to-code-in-the-age-of-ai",
+    "headline": "Is It Still Worth Learning to Code in the Age of AI?",
+    "source": "Ahead of AI",
+    "url": "https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42",
+    "publishedAt": "2026-12-21T23:10:40.000Z",
+    "topic": "LLM",
+    "summary": "I was recently a guest at a book club that was reading my book Build a Reasoning Model (From Scratch). One of the readers asked me, “Is it still worth learning to code?”"
+  },
+  {
+    "id": "ahead-of-ai-looped-transformers-qwen4-on-the-dgx-spark-and-the-open-weig",
+    "headline": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
+    "source": "Ahead of AI",
+    "url": "https://magazine.sebastianraschka.com/p/looped-transformers-qwen4-on-the-c1d704e3",
+    "publishedAt": "2026-12-21T22:53:28.000Z",
+    "topic": "LLM",
+    "summary": "Hi, I’m Sebastian Raschka."
+  },
+  {
     "id": "hacker-news-show-hn-i-built-a-custom-inference-engine-for-deepseek-flash",
     "headline": "Show HN: I built a custom inference engine for DeepSeek Flash 4.1 to beat vLLM",
     "source": "Hacker News",
@@ -42,78 +60,6 @@
     "publishedAt": "2026-12-21T18:55:13.000Z",
     "topic": "LLM",
     "summary": "cross-app-local-ai is an open source native macOS app that brings text generation, speech-to-text, and text-to-speech to any application through a single hotkey. All three AI capabilities can run entirely on-device, with"
-  },
-  {
-    "id": "arxiv-cs-cl-llms-judge-you-harshly-when-you-speak-figuratively",
-    "headline": "LLMs Judge You Harshly When You Speak Figuratively",
-    "source": "arXiv (cs.CL)",
-    "url": "https://arxiv.org/abs/2612.29571",
-    "publishedAt": "2026-12-21T05:00:00.000Z",
-    "topic": "LLM",
-    "summary": "LLMs are increasingly used to judge people and their work, from moral advice to scientific paper review. We show that these judgments become harsher when the question is phrased figuratively. Given a moral scenario, we r"
-  },
-  {
-    "id": "arxiv-cs-cl-rethinking-item-response-theory-for-llm-evaluation-with-item",
-    "headline": "Rethinking Item Response Theory for LLM Evaluation with Item-Marginalized Maximum Likelihood",
-    "source": "arXiv (cs.CL)",
-    "url": "https://arxiv.org/abs/2612.29610",
-    "publishedAt": "2026-12-21T05:00:00.000Z",
-    "topic": "Cost",
-    "summary": "Item Response Theory (IRT) is increasingly used to rank language models, analyze benchmarks, and reduce evaluation cost. Yet conventional IRT estimation was developed for a response matrix geometry with many examinees an"
-  },
-  {
-    "id": "arxiv-cs-cl-zero-llm-cross-lingual-graph-constrained-mcp-dispatch-non-bi",
-    "headline": "Zero-LLM Cross-Lingual Graph-Constrained MCP Dispatch: Non-Bijective Statutory Chaining, Split-Conformal Abstention, and the Linear-Readout Expressivity Dichotomy",
-    "source": "arXiv (cs.CL)",
-    "url": "https://arxiv.org/abs/2612.29724",
-    "publishedAt": "2026-12-21T05:00:00.000Z",
-    "topic": "LLM",
-    "summary": "Routing queries across 22 Scheduled Languages to typed Model Context Protocol (MCP) tools exposes three failure modes: small language models incur cross-script schema drift and multi-second latency; flat vector indexes i"
-  },
-  {
-    "id": "arxiv-cs-cl-physics-checks-expose-but-forced-repair-fabricates-auditing-",
-    "headline": "Physics Checks Expose, but Forced Repair Fabricates: Auditing LLM Extraction of Perovskite Solar Cell Data with a Deterministic Provenance Gate",
-    "source": "arXiv (cs.CL)",
-    "url": "https://arxiv.org/abs/2612.29853",
-    "publishedAt": "2026-12-21T05:00:00.000Z",
-    "topic": "LLM",
-    "summary": "Large language models (LLMs) are increasingly used to build materials databases from the literature, often testing extracted records against physical rules and asking the model to repair failures. We tested this safeguar"
-  },
-  {
-    "id": "arxiv-cs-cl-thinking-fast-when-you-have-no-time-training-reasoning-llms-",
-    "headline": "Thinking Fast When You Have No Time: Training Reasoning LLMs Under Time Constraints",
-    "source": "arXiv (cs.CL)",
-    "url": "https://arxiv.org/abs/2612.29871",
-    "publishedAt": "2026-12-21T05:00:00.000Z",
-    "topic": "Cost",
-    "summary": "Reasoning language models achieve strong accuracy by generating long chain-of-thought (CoT) traces, but these traces dominate inference cost. Prior work reduces this cost using explicit mechanisms such as length penaltie"
-  },
-  {
-    "id": "arxiv-cs-cl-knit-recovering-the-passage-that-top-k-truncation-cuts",
-    "headline": "KNIT: Recovering the Passage That Top-k Truncation Cuts",
-    "source": "arXiv (cs.CL)",
-    "url": "https://arxiv.org/abs/2612.30020",
-    "publishedAt": "2026-12-21T05:00:00.000Z",
-    "topic": "RAG",
-    "summary": "Retrieval-augmented generation (RAG) passes the top k passages of a retrieval pipeline to the LLM that answers. For a multi-hop question, the evidence is complete only when the top k holds every passage of the question's"
-  },
-  {
-    "id": "arxiv-cs-cl-how-well-can-llms-translate-emergency-warnings-an-evaluation",
-    "headline": "How Well Can LLMs Translate Emergency Warnings? An Evaluation of Translation Quality Using Human Error Annotations",
-    "source": "arXiv (cs.CL)",
-    "url": "https://arxiv.org/abs/2612.30044",
-    "publishedAt": "2026-12-21T05:00:00.000Z",
-    "topic": "LLM",
-    "summary": "LLMs' capabilities for emergency warning translation and their evaluation remain understudied. We annotate translations of CrisiText dataset samples using MQM, identify common error categories, and meta-evaluate LLM-base"
-  },
-  {
-    "id": "arxiv-cs-cl-delegated-authority-underuse-in-large-language-models",
-    "headline": "Delegated-Authority Underuse in Large Language Models",
-    "source": "arXiv (cs.CL)",
-    "url": "https://arxiv.org/abs/2612.30125",
-    "publishedAt": "2026-12-21T05:00:00.000Z",
-    "topic": "LLM",
-    "summary": "Suppose you ask a large language model (LLM) to revise a welcome email and give it the final say on the wording. The model gives you a draft and asks for your approval, handing the final decision back to you. We call thi"
   },
   {
     "id": "ahead-of-ai-looped-transformers-qwen4-on-the-dgx-spark-and-the-open-weig",
@@ -499,26 +445,6 @@
     "url": "https://huggingface.co/blog/ibm-granite/granite-4-2",
     "publishedAt": "2026-08-25T15:14:14.000Z",
     "topic": "LLM"
-  },
-  {
-    "id": "ahead-of-ai-how-claude-watermarks-ai-generated-text",
-    "headline": "How Claude Watermarks AI-Generated Text",
-    "source": "Ahead of AI",
-    "url": "https://magazine.sebastianraschka.com/p/claude-watermarking",
-    "publishedAt": "2026-08-22T11:11:39.000Z",
-    "topic": "LLM",
-    "summary": "A 48-minute video walkthrough of token sampling, watermark detection, and removal",
-    "imageUrl": "https://substack-post-media.s3.amazonaws.com/public/images/fb73bfb5-0291-4e5e-b425-6c3be054276e_1914x1076.png"
-  },
-  {
-    "id": "ahead-of-ai-building-an-ai-text-detector-from-scratch",
-    "headline": "Building an AI Text Detector From Scratch",
-    "source": "Ahead of AI",
-    "url": "https://magazine.sebastianraschka.com/p/ai-detector-from-scratch",
-    "publishedAt": "2026-08-15T11:54:24.000Z",
-    "topic": "LLM",
-    "summary": "An End-to-End Project With Dataset Construction, Model Training, Local Deployment, and RLVR",
-    "imageUrl": "https://substackcdn.com/image/fetch/$s_!Om23!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F875b5076-19a9-4ffe-91d4-cafa156f650a_5343x5696.png"
   },
   {
     "id": "weaviate-blog-building-foundry-part-2-where-creative-workflows-break",
