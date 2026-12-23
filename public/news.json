@@ -1,5 +1,14 @@
 [
   {
+    "id": "simon-willison-s-blog-llm-anthropic-0-32",
+    "headline": "llm-anthropic 0.32",
+    "source": "Simon Willison's Blog",
+    "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
+    "publishedAt": "2026-12-22T23:53:09.000Z",
+    "topic": "LLM",
+    "summary": "Release: llm-anthropic 0.32 Added models claude-opus-5.6 and claude-sonnet-5.6 #110 Tags: llm , anthropic , claude"
+  },
+  {
     "id": "aws-machine-learning-blog-how-sap-post-trained-amazon-nova-for-abap-and-proprietary-en",
     "headline": "How SAP post-trained Amazon Nova for ABAP and proprietary enterprise code with Amazon Nova Forge",
     "source": "AWS Machine Learning Blog",
@@ -7,6 +16,78 @@
     "publishedAt": "2026-12-22T19:42:53.000Z",
     "topic": "LLM",
     "summary": "Code LLMs do well on languages common in public data and poorly on those that aren't. This post covers a joint AWS and SAP engagement that post-trained Amazon Nova 2 Lite for ABAP and the SAP Ariba codebase using a two-s"
+  },
+  {
+    "id": "arxiv-cs-cl-automating-a-systematic-review-of-large-language-models-in-o",
+    "headline": "Automating a Systematic Review of Large Language Models in Ophthalmology Using LLM Agents",
+    "source": "arXiv (cs.CL)",
+    "url": "https://arxiv.org/abs/2612.31549",
+    "publishedAt": "2026-12-22T05:00:00.000Z",
+    "topic": "LLM",
+    "summary": "Large language models (LLMs) present an approach to automate systematic reviews of literature by taking away the burden of manually screening papers and extracting data. Despite their potential, there are several key lim"
+  },
+  {
+    "id": "arxiv-cs-cl-a-problem-level-view-of-perturbation-robustness-prediction-i",
+    "headline": "A Problem-Level View of Perturbation Robustness Prediction in Reasoning Models",
+    "source": "arXiv (cs.CL)",
+    "url": "https://arxiv.org/abs/2612.31614",
+    "publishedAt": "2026-12-22T05:00:00.000Z",
+    "topic": "RAG",
+    "summary": "Reasoning models now solve olympiad mathematics, yet their answers can change when a problem is reworded or padded with irrelevant text. The AIMO Interpretability Challenge asks whether such fragility can be predicted fo"
+  },
+  {
+    "id": "arxiv-cs-cl-sure-data-efficient-safety-guardrailing-via-internal-represe",
+    "headline": "SURE: data-efficient safety guardrailing via internal representations and uncertainty-weighted pseudo-labels",
+    "source": "arXiv (cs.CL)",
+    "url": "https://arxiv.org/abs/2612.31640",
+    "publishedAt": "2026-12-22T05:00:00.000Z",
+    "topic": "LLM",
+    "summary": "Large language models (LLMs) can produce harmful content when prompted with unsafe inputs, yet inference-time safety interventions often degrade general-purpose performance through over-refusal. We propose SURE (Semi-sup"
+  },
+  {
+    "id": "arxiv-cs-cl-can-llms-translate-what-words-don-t-say-a-difficulty-stratif",
+    "headline": "Can LLMs Translate What Words Don't Say? A Difficulty-Stratified Evaluation of Bangla Idiom Translation",
+    "source": "arXiv (cs.CL)",
+    "url": "https://arxiv.org/abs/2612.31653",
+    "publishedAt": "2026-12-22T05:00:00.000Z",
+    "topic": "LLM",
+    "summary": "Idiomatic expressions pose a persistent challenge in machine translation due to their non-compositional semantics, cultural grounding and contextual dependence. Despite recent advances in large language models (LLMs), id"
+  },
+  {
+    "id": "arxiv-cs-cl-latent-r1-learning-efficient-hybrid-reasoning-with-discrete-",
+    "headline": "Latent-R1: Learning Efficient Hybrid Reasoning with Discrete Latent Codes",
+    "source": "arXiv (cs.CL)",
+    "url": "https://arxiv.org/abs/2612.31836",
+    "publishedAt": "2026-12-22T05:00:00.000Z",
+    "topic": "Cost",
+    "summary": "Chain-of-thought reasoning improves the problem-solving capabilities of large language models (LLMs) at the expense of substantial generation cost. Latent reasoning offers a promising approach to reducing this cost, yet "
+  },
+  {
+    "id": "arxiv-cs-cl-identify-then-generate-curriculum-reinforcement-learning-wit",
+    "headline": "Identify Then Generate: Curriculum Reinforcement Learning with Preference Utility Gain for Personalized Text Generation",
+    "source": "arXiv (cs.CL)",
+    "url": "https://arxiv.org/abs/2612.31934",
+    "publishedAt": "2026-12-22T05:00:00.000Z",
+    "topic": "LLM",
+    "summary": "Personalized text generation requires large language models (LLMs) to produce responses that reflect individual users' preferences, which are typically inferred from their historical interactions. Prevailing approaches r"
+  },
+  {
+    "id": "arxiv-cs-cl-can-your-large-language-model-play-rock-paper-scissors-with-",
+    "headline": "Can Your Large Language Model Play Rock Paper Scissors with You?",
+    "source": "arXiv (cs.CL)",
+    "url": "https://arxiv.org/abs/2612.31981",
+    "publishedAt": "2026-12-22T05:00:00.000Z",
+    "topic": "LLM",
+    "summary": "Full-duplex spoken language models can process user speech and generate responses concurrently, but most do not incorporate visual information from the surrounding environment. We propose D2-Omni, an open-source, low-lat"
+  },
+  {
+    "id": "arxiv-cs-cl-see-but-don-t-say-layer-asymmetric-attention-gating-for-llm-",
+    "headline": "See but Don't Say: Layer-Asymmetric Attention Gating for LLM Safety Editing",
+    "source": "arXiv (cs.CL)",
+    "url": "https://arxiv.org/abs/2612.32019",
+    "publishedAt": "2026-12-22T05:00:00.000Z",
+    "topic": "LLM",
+    "summary": "A language model can begin a helpful answer and drift into unsafe content before it ends. The ideal correction is local, retracting the unsafe span and continuing with a safe answer that still serves the request rather t"
   },
   {
     "id": "arxiv-cs-ir-wire-enriching-knowledge-aware-recommenders-with-an-external",
@@ -54,15 +135,6 @@
     "summary": "Replacing an embedding model can require re-encoding the entire corpus. We trained two query encoders for an existing index built with Stella, a 400-million-parameter English embedding model. Constella Nano uses a smalle"
   },
   {
-    "id": "arxiv-cs-ir-vimeld-vietnamese-multi-view-enhanced-legal-decoupling-frame",
-    "headline": "ViMELD: Vietnamese Multi-view Enhanced Legal Decoupling Framework for Legal Document Retrieval",
-    "source": "arXiv (cs.IR)",
-    "url": "https://arxiv.org/abs/2612.32971",
-    "publishedAt": "2026-12-22T05:00:00.000Z",
-    "topic": "RAG",
-    "summary": "Vietnamese Legal Information Retrieval (LIR) is challenged by the implicit semantics of statutory provisions and the dense, non-linear topology of cross-references among articles. While Large Language Models (LLMs) demon"
-  },
-  {
     "id": "arxiv-cs-ir-jevrerank-typed-decision-models-as-reranking-agents-in-infor",
     "headline": "JevRerank: Typed Decision Models as Reranking Agents in Information Retrieval",
     "source": "arXiv (cs.IR)",
@@ -79,6 +151,15 @@
     "publishedAt": "2026-12-22T05:00:00.000Z",
     "topic": "RAG",
     "summary": "Contrary to prevailing belief, a smaller modality gap is not better for cross-modal retrieval. In fact, closing it substantially hurts performance. At first glance, narrowing it seems natural, since cosine ranking sugges"
+  },
+  {
+    "id": "arxiv-cs-ir-do-rag-pipelines-benefit-from-query-biased-snippets",
+    "headline": "Do RAG pipelines benefit from query-biased snippets?",
+    "source": "arXiv (cs.IR)",
+    "url": "https://arxiv.org/abs/2612.33889",
+    "publishedAt": "2026-12-22T05:00:00.000Z",
+    "topic": "RAG",
+    "summary": "Retrieval-augmented generation (RAG) inherits design choices shaped by decades of research into how humans search and consume results. Query-biased snippets are one such design choice: short extractive or abstractive sur"
   },
   {
     "id": "ahead-of-ai-is-it-still-worth-learning-to-code-in-the-age-of-ai",
