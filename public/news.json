@@ -1,5 +1,77 @@
 [
   {
+    "id": "arxiv-cs-ir-revllm-training-llms-as-judges-for-web-scale-search-relevanc",
+    "headline": "RevLLM: Training LLMs as Judges for Web-Scale Search Relevance",
+    "source": "arXiv (cs.IR)",
+    "url": "https://arxiv.org/abs/2612.37843",
+    "publishedAt": "2026-12-24T05:00:00.000Z",
+    "topic": "LLM",
+    "summary": "Accurately estimating query-document relevance is fundamental to delivering high-quality search experiences. In this work, we systematically investigate how to build reliable LLM-based relevance judges for web-scale sear"
+  },
+  {
+    "id": "arxiv-cs-ir-multimodal-retrieval-augmented-generation-for-brazilian-regu",
+    "headline": "Multimodal Retrieval-Augmented Generation for Brazilian Regulatory Documents: A Case Study with Multi-Hop, Table and Image Questions",
+    "source": "arXiv (cs.IR)",
+    "url": "https://arxiv.org/abs/2612.37853",
+    "publishedAt": "2026-12-24T05:00:00.000Z",
+    "topic": "RAG",
+    "summary": "Retrieval-augmented generation (RAG) is a natural approach for chatbots that answer questions about public regulations. Normative collections, however, constitute a particularly challenging domain because they usually co"
+  },
+  {
+    "id": "arxiv-cs-ir-parse-efficient-sparql-based-question-answering-over-knowled",
+    "headline": "PARSE: Efficient SPARQL-based Question Answering over Knowledge Graphs with Graph-Grounded Query Refinement",
+    "source": "arXiv (cs.IR)",
+    "url": "https://arxiv.org/abs/2612.37903",
+    "publishedAt": "2026-12-24T05:00:00.000Z",
+    "topic": "LLM",
+    "summary": "Prevailing Knowledge Graph Question Answering (KGQA) methods adopt a triple-walking paradigm in which an LLM reads serialized neighbourhoods of the knowledge graph (KG) and decides where to explore next, expanding the ex"
+  },
+  {
+    "id": "arxiv-cs-ir-mapper-based-chunking-for-retrieval-augmented-generation-a-t",
+    "headline": "Mapper-Based Chunking for Retrieval-Augmented Generation: A Topological Approach to Text Segmentation",
+    "source": "arXiv (cs.IR)",
+    "url": "https://arxiv.org/abs/2612.37936",
+    "publishedAt": "2026-12-24T05:00:00.000Z",
+    "topic": "RAG",
+    "summary": "This work evaluates the Mapper algorithm from Topological Data Analysis (TDA) as a text segmentation strategy for Retrieval-Augmented Generation (RAG) over Spanish-language documents that lack explicit structure. Fixed-s"
+  },
+  {
+    "id": "arxiv-cs-ir-overview-of-the-ntcir-19-r2c2-rag-responses-confident-and-co",
+    "headline": "Overview of the NTCIR-19 R2C2 (RAG Responses: Confident and Correct?) Task",
+    "source": "arXiv (cs.IR)",
+    "url": "https://arxiv.org/abs/2612.38304",
+    "publishedAt": "2026-12-24T05:00:00.000Z",
+    "topic": "RAG",
+    "summary": "This paper provides an overview of the NTCIR-19 R2C2 (RAG Responses: Confident and Correct) task, a new pilot task that evaluates the confidence scores of responses returned by RAG (Retrieval-Augmented Generation) system"
+  },
+  {
+    "id": "arxiv-cs-ir-when-does-symbolic-structure-help-retrieval-from-meeting-arc",
+    "headline": "When Does Symbolic Structure Help Retrieval from Meeting Archives? Comparing Evidence Gathering and Precedent Search",
+    "source": "arXiv (cs.IR)",
+    "url": "https://arxiv.org/abs/2612.38552",
+    "publishedAt": "2026-12-24T05:00:00.000Z",
+    "topic": "RAG",
+    "summary": "Advances in large language models (LLMs) and retrieval-augmented generation (RAG) have made grounded question answering widely practical. In enterprise settings, a natural application is supporting decision-making over m"
+  },
+  {
+    "id": "arxiv-cs-ir-evicompose-budget-constrained-evidence-composition-for-weak-",
+    "headline": "EviCompose: Budget-Constrained Evidence Composition for Weak-Signal Risk Discovery over Long-Span, Cross-Session Histories",
+    "source": "arXiv (cs.IR)",
+    "url": "https://arxiv.org/abs/2612.38643",
+    "publishedAt": "2026-12-24T05:00:00.000Z",
+    "topic": "LLM",
+    "summary": "Large language models (LLMs) have greatly advanced signal discovery from large-scale text, enabling the detection of high-stakes risks on citizen service platforms. These signals are weak as their evidence is faint, scat"
+  },
+  {
+    "id": "arxiv-cs-ir-doclayout-mm-rag-bench-a-provenance-linked-benchmark-for-doc",
+    "headline": "DocLayout-MM-RAG Bench: A Provenance-Linked Benchmark for Document-Structure Representation, Supporting-Evidence Retrieval, and Answer Generation",
+    "source": "arXiv (cs.IR)",
+    "url": "https://arxiv.org/abs/2612.38955",
+    "publishedAt": "2026-12-24T05:00:00.000Z",
+    "topic": "RAG",
+    "summary": "Purpose: We present DocLayout-MM-RAG Bench, a provenance-linked benchmark for evaluating retrieval-augmented generation (RAG) over visually structured documents across document-structure representation, supporting-eviden"
+  },
+  {
     "id": "simon-willison-s-blog-llm-anthropic-0-32",
     "headline": "llm-anthropic 0.32",
     "source": "Simon Willison's Blog",
