@@ -54,15 +54,6 @@
     "summary": "Datasette Files (Datasette Advent Day 21) datasette-files is a plugin that adds file storage and management to Datasette. File content is stored in a BLOB table, on the filesystem, or in object storage using plugins like"
   },
   {
-    "id": "aws-machine-learning-blog-cyber-security-llm-training-and-long-context-inference-at-tr",
-    "headline": "Cyber security LLM training and long-context inference at TrendAI",
-    "source": "AWS Machine Learning Blog",
-    "url": "https://aws.amazon.com/blogs/machine-learning/cyber-security-llm-training-and-long-context-inference-at-trendai/",
-    "publishedAt": "2026-12-21T18:57:41.000Z",
-    "topic": "LLM",
-    "summary": "Learn how TrendAI and the AWS Forward Deployed Engineering improved reasoning quality and long-context inference efficiency for a production cyber security LLM, cutting P95 latency in us-east-1 from 214 seconds to 25 sec"
-  },
-  {
     "id": "ahead-of-ai-looped-transformers-qwen4-on-the-dgx-spark-and-the-open-weig",
     "headline": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
     "source": "Ahead of AI",
