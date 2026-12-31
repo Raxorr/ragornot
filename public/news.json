@@ -1,5 +1,24 @@
 [
   {
+    "id": "aws-machine-learning-blog-reduce-block-storage-costs-with-amazon-ebs-adaptive-volumes-",
+    "headline": "Reduce block storage costs with Amazon EBS Adaptive Volumes and AWS Transform",
+    "source": "AWS Machine Learning Blog",
+    "url": "https://aws.amazon.com/blogs/machine-learning/reduce-block-storage-costs-with-amazon-ebs-adaptive-volumes-and-aws-transform/",
+    "publishedAt": "2026-12-31T17:56:15.000Z",
+    "topic": "RAG",
+    "summary": "Amazon EBS Adaptive Volumes (gp3a and io2a) bill storage on the data you store, not the capacity you provision, so migrated volumes can keep their on-premises sizes without paying for empty space. AWS Transform recommend"
+  },
+  {
+    "id": "ahead-of-ai-the-state-of-llms-2026-what-changed-what-worked-and-what-s-n",
+    "headline": "The State of LLMs 2026: What Changed, What Worked, and What’s Next",
+    "source": "Ahead of AI",
+    "url": "https://magazine.sebastianraschka.com/p/the-state-of-llms-2026",
+    "publishedAt": "2026-12-31T12:06:14.000Z",
+    "topic": "LLM",
+    "summary": "A (Mostly) Technical Recap of 2026’s AI Highlights and My Predictions for 2027",
+    "imageUrl": "https://substack-post-media.s3.amazonaws.com/public/images/3ed36145-38c6-40cd-8a1f-2c0eb2715bd5_2912x1632.png"
+  },
+  {
     "id": "hacker-news-the-state-of-rust-llm-inference",
     "headline": "The state of Rust LLM inference",
     "source": "Hacker News",
@@ -15,15 +34,6 @@
     "publishedAt": "2026-12-22T23:53:09.000Z",
     "topic": "LLM",
     "summary": "Release: llm-anthropic 0.32 Added models claude-opus-5.6 and claude-sonnet-5.6 #110 Tags: llm , anthropic , claude"
-  },
-  {
-    "id": "aws-machine-learning-blog-how-sap-post-trained-amazon-nova-for-abap-and-proprietary-en",
-    "headline": "How SAP post-trained Amazon Nova for ABAP and proprietary enterprise code with Amazon Nova Forge",
-    "source": "AWS Machine Learning Blog",
-    "url": "https://aws.amazon.com/blogs/machine-learning/how-sap-post-trained-amazon-nova-for-abap-and-proprietary-enterprise-code-with-amazon-nova-forge/",
-    "publishedAt": "2026-12-22T19:42:53.000Z",
-    "topic": "LLM",
-    "summary": "Code LLMs do well on languages common in public data and poorly on those that aren't. This post covers a joint AWS and SAP engagement that post-trained Amazon Nova 2 Lite for ABAP and the SAP Ariba codebase using a two-s"
   },
   {
     "id": "ahead-of-ai-is-it-still-worth-learning-to-code-in-the-age-of-ai",
@@ -375,16 +385,6 @@
     "publishedAt": "2026-09-11T10:00:00.000Z",
     "topic": "RAG",
     "summary": "Learn how OpenAI evolved Habitat from a Python library into a globally distributed storage platform serving 1 billion ChatGPT users and 22M requests per second."
-  },
-  {
-    "id": "ahead-of-ai-gpt-6-astra-looped-transformers-and-hidden-reasoning",
-    "headline": "GPT-6 Astra, Looped Transformers, and Hidden Reasoning",
-    "source": "Ahead of AI",
-    "url": "https://magazine.sebastianraschka.com/p/gpt-6-astra-looped-transformers-and",
-    "publishedAt": "2026-09-09T11:14:25.000Z",
-    "topic": "LLM",
-    "summary": "A Look at Recurrent Depth, Hidden Chains of Thought, and Recent Research on Looping Transformer Blocks",
-    "imageUrl": "https://substack-post-media.s3.amazonaws.com/public/images/3d2ac2ec-ab80-43a8-aa93-a33a846dda43_1564x874.png"
   },
   {
     "id": "hugging-face-blog-benchmirt-what-are-llm-benchmarks-actually-measuring",
