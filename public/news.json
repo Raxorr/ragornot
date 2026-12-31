@@ -1,75 +1,11 @@
 [
   {
-    "id": "arxiv-cs-cl-speech-llm-for-faithful-disfluency-aware-l2-transcription",
-    "headline": "Speech-LLM for Faithful Disfluency-aware L2 Transcription",
-    "source": "arXiv (cs.CL)",
-    "url": "https://arxiv.org/abs/2612.42382",
-    "publishedAt": "2026-12-30T05:00:00.000Z",
-    "topic": "LLM",
-    "summary": "Automatic speech recognition (ASR) for second-language (L2) learner speech remains challenging, as disfluency tags such as false starts and hesitations carry diagnostic value for proficiency assessment yet are systematic"
-  },
-  {
-    "id": "arxiv-cs-cl-put-the-gold-labels-on-the-shortcut-breaking-data-label-allo",
-    "headline": "Put the Gold Labels on the Shortcut-Breaking Data: Label Allocation for Robust Distillation from LLM Teachers",
-    "source": "arXiv (cs.CL)",
-    "url": "https://arxiv.org/abs/2612.42458",
-    "publishedAt": "2026-12-30T05:00:00.000Z",
-    "topic": "LLM",
-    "summary": "Small classifiers are distilled from a large language model teacher's labels and made robust by adding training pairs that break a shortcut, a surface cue that often points to the right label but can mislead models that "
-  },
-  {
-    "id": "arxiv-cs-cl-lightweight-detection-of-ai-generated-text-across-domains-a-",
-    "headline": "Lightweight Detection of AI-Generated Text Across Domains: A Comparative Study of TF-IDF and Sentence Embedding Classifiers on the HC3 Benchmark",
-    "source": "arXiv (cs.CL)",
-    "url": "https://arxiv.org/abs/2612.42461",
-    "publishedAt": "2026-12-30T05:00:00.000Z",
-    "topic": "LLM",
-    "summary": "Most detectors of text written by large language models (LLMs) use fine-tuned transformers or score text with a large language model, which needs a graphics processing unit (GPU). This paper compares five classifiers tha"
-  },
-  {
-    "id": "arxiv-cs-cl-llms-and-formal-grammar",
-    "headline": "LLMs and Formal Grammar",
-    "source": "arXiv (cs.CL)",
-    "url": "https://arxiv.org/abs/2612.42512",
-    "publishedAt": "2026-12-30T05:00:00.000Z",
-    "topic": "LLM",
-    "summary": "Do large language models (LLMs) genuinely understand language, or are they merely stochastic parrots? We take the position that this is a false dichotomy. Externally, the token-generation process of an LLM is faithfully "
-  },
-  {
-    "id": "arxiv-cs-cl-pointwise-kl-clipping-and-late-training-drift-in-on-policy-s",
-    "headline": "Pointwise KL Clipping and Late-Training Drift in On-Policy Self-Distillation",
-    "source": "arXiv (cs.CL)",
-    "url": "https://arxiv.org/abs/2612.42562",
-    "publishedAt": "2026-12-30T05:00:00.000Z",
-    "topic": "RAG",
-    "summary": "On-policy self-distillation (OPSD) fine-tunes a reasoning model on its own sampled solutions, with the same model, shown the reference solution, acting as the teacher. Its gains are fragile: accuracy improves for about a"
-  },
-  {
-    "id": "arxiv-cs-cl-inquirydx-diagnostic-state-guided-active-evidence-acquisitio",
-    "headline": "InquiryDx: Diagnostic-State-Guided Active Evidence Acquisition for Clinical Diagnosis",
-    "source": "arXiv (cs.CL)",
-    "url": "https://arxiv.org/abs/2612.42580",
-    "publishedAt": "2026-12-30T05:00:00.000Z",
-    "topic": "LLM",
-    "summary": "Large language models (LLMs) reason well over fixed case narratives, while recent medical agents extend diagnosis to multi-turn inquiry. Yet clinical diagnosis under incomplete information requires more than sustaining a"
-  },
-  {
-    "id": "arxiv-cs-cl-longer-company-lower-scores-neighbor-length-contamination-in",
-    "headline": "Longer Company, Lower Scores: Neighbor-Length Contamination in Batched LLM-as-Judge Scoring",
-    "source": "arXiv (cs.CL)",
-    "url": "https://arxiv.org/abs/2612.42635",
-    "publishedAt": "2026-12-30T05:00:00.000Z",
-    "topic": "LLM",
-    "summary": "Large language models are widely used as pointwise judges that assign each response an absolute score; in batched pointwise scoring, several candidates are scored together in a single call. Unfortunately, such scores are"
-  },
-  {
-    "id": "arxiv-cs-cl-inheriting-generalizable-knowledge-from-llms-to-diverse-vert",
-    "headline": "Inheriting Generalizable Knowledge from LLMs to Diverse Vertical Tasks",
-    "source": "arXiv (cs.CL)",
-    "url": "https://arxiv.org/abs/2612.42686",
-    "publishedAt": "2026-12-30T05:00:00.000Z",
-    "topic": "LLM",
-    "summary": "Large language models (LLMs) have demonstrated remarkable generalization across diverse tasks, suggesting the existence of task-agnostic, generalizable knowledge encoded within them. However, how to systematically extrac"
+    "id": "hacker-news-the-state-of-rust-llm-inference",
+    "headline": "The state of Rust LLM inference",
+    "source": "Hacker News",
+    "url": "https://news.ycombinator.com/item?id=51128386",
+    "publishedAt": "2026-12-31T03:48:26.000Z",
+    "topic": "LLM"
   },
   {
     "id": "simon-willison-s-blog-llm-anthropic-0-32",
@@ -449,14 +385,6 @@
     "topic": "LLM",
     "summary": "A Look at Recurrent Depth, Hidden Chains of Thought, and Recent Research on Looping Transformer Blocks",
     "imageUrl": "https://substack-post-media.s3.amazonaws.com/public/images/3d2ac2ec-ab80-43a8-aa93-a33a846dda43_1564x874.png"
-  },
-  {
-    "id": "hacker-news-show-hn-zero-downtime-embedding-model-upgrades",
-    "headline": "Show HN: Zero downtime embedding model upgrades",
-    "source": "Hacker News",
-    "url": "https://github.com/arnsri33/embedflow",
-    "publishedAt": "2026-09-08T02:35:36.000Z",
-    "topic": "AI"
   },
   {
     "id": "hugging-face-blog-benchmirt-what-are-llm-benchmarks-actually-measuring",
