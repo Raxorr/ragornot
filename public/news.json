@@ -19,6 +19,14 @@
     "imageUrl": "https://substack-post-media.s3.amazonaws.com/public/images/3ed36145-38c6-40cd-8a1f-2c0eb2715bd5_2912x1632.png"
   },
   {
+    "id": "hacker-news-the-state-of-rust-llm-inference",
+    "headline": "The state of Rust LLM inference",
+    "source": "Hacker News",
+    "url": "https://news.ycombinator.com/item?id=51128386",
+    "publishedAt": "2026-12-31T03:48:26.000Z",
+    "topic": "LLM"
+  },
+  {
     "id": "simon-willison-s-blog-llm-anthropic-0-32",
     "headline": "llm-anthropic 0.32",
     "source": "Simon Willison's Blog",
@@ -101,6 +109,14 @@
     "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/FINAL__2_-__A__BLOG-IMG__Embedd.max-600x600.format-webp.webp"
   },
   {
+    "id": "hacker-news-show-hn-parfumtracker-track-fragrance-prices-across-the-us-a",
+    "headline": "Show HN: ParfumTracker – Track fragrance prices across the US and pay less",
+    "source": "Hacker News",
+    "url": "https://parfumtracker.app/en",
+    "publishedAt": "2026-12-17T11:56:19.000Z",
+    "topic": "RAG"
+  },
+  {
     "id": "ahead-of-ai-how-us-and-chinese-llms-build-on-each-other",
     "headline": "How US and Chinese LLMs Build on Each Other",
     "source": "Ahead of AI",
@@ -138,6 +154,14 @@
     "summary": "How to keep search quality while migrating a collection from one embedding model to another in-place, by using reference z-score fusion to merge results from both models."
   },
   {
+    "id": "hacker-news-routing-support-agent-llm-calls-cut-inference-costs-by-45-at",
+    "headline": "Routing support agent LLM calls cut inference costs by 45% at the same quality",
+    "source": "Hacker News",
+    "url": "https://weflayr.com/blog/prompt-caching-routing/",
+    "publishedAt": "2026-12-01T16:20:39.000Z",
+    "topic": "Cost"
+  },
+  {
     "id": "openai-hebbia-sees-improvements-in-financial-research-with-gpt-6-as",
     "headline": "Hebbia sees improvements in financial research with GPT-6 Astra",
     "source": "OpenAI",
@@ -154,6 +178,14 @@
     "publishedAt": "2026-11-18T00:00:00.000Z",
     "topic": "RAG",
     "summary": "If you search code, you&rsquo;ve probably asked this: is a code-specific embedding model worth it, or is a strong general one good enough? Papr&rsquo;s papr-embed-code-1 is a good test case. It&rsquo;s Qwen3-Embedding tr"
+  },
+  {
+    "id": "hacker-news-show-hn-trnrt-an-open-source-llm-inference-engine-for-aws-tr",
+    "headline": "Show HN: TrnRT – An open-source LLM inference engine for AWS Trainium",
+    "source": "Hacker News",
+    "url": "https://github.com/RunanywhereAI/trnrt",
+    "publishedAt": "2026-11-17T16:01:04.000Z",
+    "topic": "LLM"
   },
   {
     "id": "ahead-of-ai-understanding-positional-embeddings-in-modern-llms",
@@ -261,6 +293,14 @@
     "summary": "Qdrant 1.20.0 is out! Let&rsquo;s look at the main features for this version: BM25 on Full-Text Indexes and Code Search: Rank by BM25 straight from your payload text, with no embeddings to generate. Plus, better code sea"
   },
   {
+    "id": "hacker-news-macos-27-has-a-built-in-offline-llm-you-can-call-from-termin",
+    "headline": "macOS 27 has a built-in, offline LLM you can call from Terminal",
+    "source": "Hacker News",
+    "url": "https://news.ycombinator.com/item?id=50185265",
+    "publishedAt": "2026-10-21T18:17:50.000Z",
+    "topic": "LLM"
+  },
+  {
     "id": "hugging-face-blog-how-specializing-the-vocabulary-of-slms-can-cut-inference-co",
     "headline": "How Specializing the Vocabulary of SLMs Can Cut Inference Cost by 77% in Real Applications",
     "source": "Hugging Face Blog",
@@ -287,12 +327,28 @@
     "summary": "Every retrieval pipeline starts with the same call: how big is a chunk? Too small, and a chunk loses its context. Too big, and the embedding model cuts it off. DMIS Lab&rsquo;s UltraBERT-Embed-150M moves that cutoff to 3"
   },
   {
+    "id": "hacker-news-launch-hn-consus-yc-f24-llm-gateway-for-companies-handling-s",
+    "headline": "Launch HN: Consus (YC F24) – LLM gateway for companies handling sensitive data",
+    "source": "Hacker News",
+    "url": "https://news.ycombinator.com/item?id=50073471",
+    "publishedAt": "2026-10-13T15:41:00.000Z",
+    "topic": "LLM"
+  },
+  {
     "id": "hacker-news-agentic-retrieval-augmented-generation-a-survey-on-agentic-r",
     "headline": "Agentic Retrieval-Augmented Generation: A Survey on Agentic RAG",
     "source": "Hacker News",
     "url": "https://arxiv.org/abs/2501.09136",
     "publishedAt": "2026-10-13T14:31:07.000Z",
     "topic": "RAG"
+  },
+  {
+    "id": "hacker-news-show-hn-liquid-inference-auto-routing-to-competitive-llm-mar",
+    "headline": "Show HN: Liquid Inference – auto-routing to competitive LLM marketplace",
+    "source": "Hacker News",
+    "url": "https://liquidinference.ai/",
+    "publishedAt": "2026-10-09T14:52:04.000Z",
+    "topic": "LLM"
   },
   {
     "id": "deepmind-blog-embeddinggemma-2-an-open-lightweight-multimodal-embedding-mo",
@@ -340,14 +396,6 @@
     "summary": "Learn how OpenAI evolved Habitat from a Python library into a globally distributed storage platform serving 1 billion ChatGPT users and 22M requests per second."
   },
   {
-    "id": "hacker-news-show-hn-zero-downtime-embedding-model-upgrades",
-    "headline": "Show HN: Zero downtime embedding model upgrades",
-    "source": "Hacker News",
-    "url": "https://github.com/arnsri33/embedflow",
-    "publishedAt": "2026-09-08T02:35:36.000Z",
-    "topic": "AI"
-  },
-  {
     "id": "hugging-face-blog-benchmirt-what-are-llm-benchmarks-actually-measuring",
     "headline": "BenchMIRT: What are LLM benchmarks actually measuring?",
     "source": "Hugging Face Blog",
@@ -381,22 +429,6 @@
     "topic": "LLM"
   },
   {
-    "id": "hacker-news-offline-rag-on-ios-with-spatial-integration",
-    "headline": "Offline RAG on iOS with Spatial Integration",
-    "source": "Hacker News",
-    "url": "https://news.ycombinator.com/item?id=49371913",
-    "publishedAt": "2026-08-20T08:28:22.000Z",
-    "topic": "RAG"
-  },
-  {
-    "id": "hacker-news-show-hn-i-built-a-claude-code-plugin-to-query-10-6m-earnings",
-    "headline": "Show HN: I built a Claude Code plugin to query 10.6M earnings-call embeddings",
-    "source": "Hacker News",
-    "url": "https://fn2.ai/claude",
-    "publishedAt": "2026-08-14T22:09:36.000Z",
-    "topic": "LLM"
-  },
-  {
     "id": "weaviate-blog-building-foundry-part-2-where-creative-workflows-break",
     "headline": "Building Foundry Part 2: Where creative workflows break",
     "source": "Weaviate Blog",
@@ -424,22 +456,6 @@
     "summary": "OpenAI outlines its commitment to advancing American science working with the U.S. Department of Energy and national labs to use frontier AI to accelerate discovery."
   },
   {
-    "id": "hacker-news-rag",
-    "headline": "RAG",
-    "source": "Hacker News",
-    "url": "https://www.pinecone.io/learn/retrieval-augmented-generation/",
-    "publishedAt": "2026-07-07T05:34:43.000Z",
-    "topic": "RAG"
-  },
-  {
-    "id": "hacker-news-show-hn-rag-vector-db-cost-calculator",
-    "headline": "Show HN: RAG Vector DB Cost Calculator",
-    "source": "Hacker News",
-    "url": "https://tools.superml.org/calculators/rag-vector-db-cost-calculator",
-    "publishedAt": "2026-06-26T22:19:14.000Z",
-    "topic": "RAG"
-  },
-  {
     "id": "deepmind-blog-strengthening-singapore-s-ai-future-a-new-national-partnersh",
     "headline": "Strengthening Singapore’s AI Future: A New National Partnership",
     "source": "DeepMind Blog",
@@ -448,22 +464,6 @@
     "topic": "Environment",
     "summary": "Google DeepMind and Singapore partner to apply frontier AI to address complex challenges across health, education, and sustainability and more.",
     "imageUrl": "https://lh3.googleusercontent.com/Woiv_MqlJsgv6bSWD505JCSu936VdLLtR0y7Ev1wPWDmuhFK1SYxkpyU4N2vhSpSMl22NAtbxuZ1yFMHIcDFwABNZIgRtX0ccRXxWiBaHETRXUQEZQ=w528-h297-n-nu-rw-lo"
-  },
-  {
-    "id": "hacker-news-show-hn-i-built-a-search-engine-for-llms-txt-sites",
-    "headline": "Show HN: I built a search engine for llms.txt sites",
-    "source": "Hacker News",
-    "url": "https://statespace.com/",
-    "publishedAt": "2026-04-28T16:02:05.000Z",
-    "topic": "LLM"
-  },
-  {
-    "id": "hacker-news-rag-pipelines-leaking-pii-into-vector-databases-and-nobody-s",
-    "headline": "RAG pipelines, leaking PII into vector databases and nobody's talking about it",
-    "source": "Hacker News",
-    "url": "https://comply-tech.co.uk/blog/rag-pipeline-pii-vector-embeddings.html",
-    "publishedAt": "2026-04-24T09:21:55.000Z",
-    "topic": "RAG"
   },
   {
     "id": "the-gradient-after-orthogonality-virtue-ethical-agency-and-ai-alignment",
