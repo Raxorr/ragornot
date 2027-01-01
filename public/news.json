@@ -19,14 +19,6 @@
     "imageUrl": "https://substack-post-media.s3.amazonaws.com/public/images/3ed36145-38c6-40cd-8a1f-2c0eb2715bd5_2912x1632.png"
   },
   {
-    "id": "hacker-news-the-state-of-rust-llm-inference",
-    "headline": "The state of Rust LLM inference",
-    "source": "Hacker News",
-    "url": "https://news.ycombinator.com/item?id=51128386",
-    "publishedAt": "2026-12-31T03:48:26.000Z",
-    "topic": "LLM"
-  },
-  {
     "id": "simon-willison-s-blog-llm-anthropic-0-32",
     "headline": "llm-anthropic 0.32",
     "source": "Simon Willison's Blog",
@@ -394,6 +386,14 @@
     "publishedAt": "2026-09-11T10:00:00.000Z",
     "topic": "RAG",
     "summary": "Learn how OpenAI evolved Habitat from a Python library into a globally distributed storage platform serving 1 billion ChatGPT users and 22M requests per second."
+  },
+  {
+    "id": "hacker-news-show-hn-zero-downtime-embedding-model-upgrades",
+    "headline": "Show HN: Zero downtime embedding model upgrades",
+    "source": "Hacker News",
+    "url": "https://github.com/arnsri33/embedflow",
+    "publishedAt": "2026-09-08T02:35:36.000Z",
+    "topic": "AI"
   },
   {
     "id": "hugging-face-blog-benchmirt-what-are-llm-benchmarks-actually-measuring",
