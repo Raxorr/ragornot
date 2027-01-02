@@ -1,5 +1,14 @@
 [
   {
+    "id": "simon-willison-s-blog-2026-in-llms-the-year-of-tools-in-a-loop",
+    "headline": "2026 in LLMs: The year of tools in a loop",
+    "source": "Simon Willison's Blog",
+    "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+    "publishedAt": "2027-01-01T23:58:18.000Z",
+    "topic": "LLM",
+    "summary": "2026 was an extraordinary year for LLMs. The AI labs found a business model which scored Anthropic a trillion dollar IPO. Agents are a useful category of software now. The practice of software development has been transf"
+  },
+  {
     "id": "hacker-news-how-hungry-is-ai-benchmarking-energy-water-carbon-footprint-",
     "headline": "How Hungry Is AI? Benchmarking Energy, Water, Carbon Footprint of LLM Inference",
     "source": "Hacker News",
