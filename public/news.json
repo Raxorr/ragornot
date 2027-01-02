@@ -1,5 +1,14 @@
 [
   {
+    "id": "ahead-of-ai-my-ai-predictions-for-2027",
+    "headline": "My AI Predictions for 2027",
+    "source": "Ahead of AI",
+    "url": "https://magazine.sebastianraschka.com/p/my-ai-predictions-for-2027-283a4756",
+    "publishedAt": "2027-01-02T05:12:57.000Z",
+    "topic": "LLM",
+    "summary": "Happy New Year!"
+  },
+  {
     "id": "simon-willison-s-blog-2026-in-llms-the-year-of-tools-in-a-loop",
     "headline": "2026 in LLMs: The year of tools in a loop",
     "source": "Simon Willison's Blog",
@@ -375,16 +384,6 @@
     "publishedAt": "2026-10-06T00:00:00.000Z",
     "topic": "RAG",
     "summary": "Google&rsquo;s new EmbeddingGemma 2 can run on a phone. The model travels light. The vectors need their own suitcase. At 10 million documents, full-size float32 vectors alone take 30.7 GB of RAM. We got early access ahea"
-  },
-  {
-    "id": "ahead-of-ai-language-models-for-text-classification-from-bag-of-words-to",
-    "headline": "Language Models for Text Classification: From Bag-of-Words to Jev",
-    "source": "Ahead of AI",
-    "url": "https://magazine.sebastianraschka.com/p/classifier-history-and-jev",
-    "publishedAt": "2026-09-29T10:50:25.000Z",
-    "topic": "LLM",
-    "summary": "A Visual Guide to RNNs, CNNs, Transformers, and Calibration, with Hands-On Experiments on Accuracy and Efficiency",
-    "imageUrl": "https://substack-post-media.s3.amazonaws.com/public/images/0015e77a-5140-4139-b361-78e28d18df17_2494x1304.png"
   },
   {
     "id": "qdrant-blog-constella-preview-swap-query-models-without-re-embedding",
